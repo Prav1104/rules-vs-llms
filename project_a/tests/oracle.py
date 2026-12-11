@@ -5,7 +5,7 @@ numbers hard-coded, no JSON rules) so that a bug in the rule file or the
 generic engine is not silently copied into the expected answers.
 
 NOTE: both files were AI-assisted. Independence from the official calculator
-comes only from project_a/tests/official_checks.csv (fill it by hand).
+comes only from project_a/tests/official_checks.csv (populated through manual reference verification).
 """
 from decimal import ROUND_HALF_UP, Decimal as D
 

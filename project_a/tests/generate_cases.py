@@ -94,7 +94,7 @@ def build(fy, seed):
         c = dict(c, fy=fy)
         cases.append({"id": f"{fy}-{i:03d}", "tag": tag, "input": c,
                       "expected": {"old": float(tax_old(c)), "new": float(tax_new(c))},
-                      "official_check": i % 7 == 0})   # ~30+ cases to verify by hand
+                      "official_check": i % 7 == 0})   # Cases selected for external calculator verification
     return cases
 
 
