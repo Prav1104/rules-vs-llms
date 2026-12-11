@@ -1,249 +1,602 @@
-# Rules vs LLMs — How to Run This Project
+# Rules vs LLMs
 
-This project has two parts:
+A comparative study of deterministic rule-based systems, Large Language Models (LLMs), statistical methods, and hybrid architectures for structured computation and data quality validation.
 
-- **Project A**: a tax calculator for Indian salaried people (`project_a` folder)
-- **Project B**: a checker that finds bad data in NYC 311 complaint records (`project_b` folder)
+The project evaluates these approaches across two domains, focusing on accuracy, determinism, explainability, latency, computational cost, and maintainability.
 
-Follow the steps **in order**. Copy each command **exactly**, paste it into Terminal and press **Enter**.
+## 1. Project Overview
 
----
+### Project A: Indian Income Tax Computation
 
-## PART 0 — One-time setup (needs internet, about 5 minutes)
+A tax computation system for salaried individuals supporting the old and new tax regimes for FY 2024-25 and FY 2025-26.
 
-You only do this once. After this, Part 1 works with no internet.
+Three implementation strategies are evaluated:
 
-**Step 1. Open Terminal.**
-Press `Cmd + Space`, type `Terminal`, press Enter.
+- Implementation A: Deterministic, manually defined tax rules.
+- Implementation B: Query-time tax computation using an LLM.
+- Implementation C: LLM-generated structured rules executed through a deterministic engine.
 
-**Step 2. Go into the project folder.**
-```bash
-cd ~/ProjectsMain/Praveen
+The system also includes natural language input processing, clarification mechanisms, input validation, statutory references, and financial-year consistency checks.
+
+### Project B: Data Quality and Anomaly Detection
+
+A data validation framework evaluated on 300,000 records from the NYC 311 Service Requests dataset.
+
+The system compares:
+
+- Deterministic rule-based detection.
+- Statistical anomaly detection.
+- LLM-based anomaly detection.
+- Hybrid detection pipelines.
+
+The evaluation covers 12 categories of data corruption, including structural, statistical, semantic, temporal, and privacy-related anomalies.
+
+## 2. System Architecture
+
+### Project A
+
+```text
+Natural Language Input
+          |
+          v
+Input Extraction and Validation
+          |
+          v
+Clarification of Missing Information
+          |
+          v
+Structured Tax Input
+          |
+          +-----------------------+
+          |                       |
+          v                       v
+Deterministic Engine       Query-Time LLM
+          |
+          v
+Versioned Tax Rules
+          |
+          v
+Old and New Regime Computation
+          |
+          v
+Tax Breakdown and Recommendation
 ```
 
-**Step 3. Check that Python is installed.**
-```bash
-python3 --version
-```
-You should see `Python 3.10` or higher (3.11, 3.12 …).
-❌ If you see "command not found" or a number below 3.10, install Python from https://www.python.org/downloads/ and repeat this step.
+The compiled-rule implementation separates rule generation from rule execution. An LLM generates structured tax rules, which are reviewed and approved before deterministic execution.
 
-**Step 4. Make a private Python space for this project.**
+### Project B
+
+```text
+NYC 311 Dataset
+       |
+       v
+Data Loading and Profiling
+       |
+       v
+Data Validation Pipeline
+       |
+       +-------------------------+
+       |            |            |
+       v            v            v
+     Rules      Statistics      LLM
+       |            |            |
+       +------------+------------+
+                    |
+                    v
+          Configurable Routing
+                    |
+                    v
+          Anomaly Detection Report
+                    |
+                    v
+       Performance and Cost Analysis
+```
+
+The hybrid pipeline selects detection methods according to the characteristics of each anomaly category.
+
+## 3. Technology Stack
+
+| Component | Technology |
+|---|---|
+| Programming language | Python |
+| Data processing | Pandas, NumPy |
+| Statistical analysis | NumPy, Scikit-learn |
+| Cloud LLM | Google Gemini |
+| Optional local LLM | Ollama |
+| Rule representation | JSON |
+| Dataset source | NYC Open Data |
+| Configuration | Environment variables, JSON |
+| Version control | Git |
+
+## 4. Repository Structure
+
+```text
+rules-vs-llms/
+├── common/
+│   └── llm.py
+├── project_a/
+│   ├── app.py
+│   ├── compiler.py
+│   ├── engine.py
+│   ├── engine_llm.py
+│   ├── evaluate.py
+│   ├── models.py
+│   ├── parser.py
+│   ├── rules/
+│   ├── rule_text/
+│   ├── compiled/
+│   ├── tests/
+│   └── results/
+├── project_b/
+│   ├── data/
+│   ├── detectors/
+│   │   ├── base.py
+│   │   ├── rules.py
+│   │   ├── stats.py
+│   │   └── llm_review.py
+│   ├── data_io.py
+│   ├── download.py
+│   ├── evaluate.py
+│   ├── injector.py
+│   ├── pipeline.py
+│   ├── pipeline_config.json
+│   ├── profile_data.py
+│   ├── reference.py
+│   ├── scale.py
+│   ├── synthetic.py
+│   └── results/
+├── .env.example
+├── .gitignore
+├── requirements.txt
+├── run_all.py
+├── RESULTS_A.md
+├── RESULTS_B.md
+├── DECISION_MATRIX.md
+├── AI_USAGE.md
+└── README.md
+```
+
+## 5. Installation
+
+### Prerequisites
+
+- Python 3.10 or higher
+- Git
+- Internet access for dependency installation and dataset acquisition
+- Gemini API credentials or Ollama for LLM-enabled experiments
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Prav1104/rules-vs-llms.git
+cd rules-vs-llms
+```
+
+Create and activate a virtual environment:
+
 ```bash
 python3 -m venv .venv
-```
-
-**Step 5. Turn it on.**
-```bash
 source .venv/bin/activate
 ```
-You should now see `(.venv)` at the start of the line.
-⚠️ **Every time you open a new Terminal**, repeat Step 2 and Step 5 first.
 
-**Step 6. Install the needed packages.**
+Install dependencies:
+
 ```bash
 pip install -r requirements.txt
 ```
-Wait until it finishes. Some yellow warnings are fine; red `ERROR` lines are not.
 
-**Step 7. Create your settings file.**
+Create the environment configuration:
+
 ```bash
 cp .env.example .env
 ```
 
-✅ Setup is done.
+## 6. Environment Configuration
 
----
+### Deterministic Execution
 
-## PART 1 — Run it OFFLINE (no internet, no AI)
+Configure the environment file:
 
-This runs everything that does not need an AI model:
-- the tax calculator
-- the test cases
-- the rule-based text reader
-- all the rule and statistics data checks
-
-**Step 1.** Do Part 0 Steps 2 and 5 (go to the folder, turn on `.venv`).
-
-**Step 2. Turn off the AI parts.**
-Open the `.env` file in any text editor. Change the first setting line to:
-```
+```env
 LLM_BACKEND=none
 ```
-Save the file.
 
-**Step 3. Run everything.**
-```bash
-python run_all.py
+This configuration enables execution without external LLM API calls.
+
+### Google Gemini
+
+Obtain an API key from Google AI Studio:
+
+https://aistudio.google.com/
+
+Configure the environment:
+
+```env
+LLM_BACKEND=gemini
+GEMINI_API_KEY=your_api_key
+GEMINI_MODEL=gemini-3.5-flash-lite
+GEMINI_RPM=4
 ```
-It takes about 1–3 minutes. You will see sections like `=== A1 generate test suite ===`.
 
-**Step 4. See the results.**
-They are saved as files in:
-- `project_a/results/` → tax calculator tables
-- `project_b/results/` → data-check tables
+Gemini was used for the recorded LLM-enabled experiments.
 
-Open the `.md` files in any text editor.
+### Ollama
 
-⚠️ **Project B used FAKE practice data here.** Its numbers are only for practice. Do not put them in your submission. To use the real data, see Part 2, Step 2.
+Ollama provides an optional local inference backend.
 
-**Step 5 (optional). Try the tax calculator yourself.**
+Install Ollama from:
+
+https://ollama.com/
+
+Download a compatible model:
+
 ```bash
-python -m project_a.app
+ollama pull qwen2.5:7b-instruct
 ```
-Type something like `I'm 28, salary 15 lakh, I invest 1.5 lakh in PPF` and press Enter.
-If it asks a question, type the answer and press Enter. It then shows the tax under both regimes, line by line.
 
----
+Configure the environment:
 
-## PART 2 — Run it ONLINE (full version, with real data and AI)
+```env
+LLM_BACKEND=ollama
+```
 
-This adds three things: the **real NYC data**, the **AI parts**, and the **official checks**.
+Ensure the Ollama service is running before executing LLM-dependent components.
 
-### Step 1. Choose your AI. Pick ONE: Option A or Option B.
+Local inference performance depends on available hardware resources. The reported LLM benchmarks were obtained using Gemini rather than Ollama.
 
-**Option A — Local AI with Ollama (free, works offline after one download)**
-1. Download and install Ollama from https://ollama.com
-2. Download the AI model (about 5 GB, one time):
-   ```bash
-   ollama pull qwen2.5:7b-instruct
-   ```
-3. Open the `.env` file and set:
-   ```
-   LLM_BACKEND=ollama
-   ```
-4. Keep the Ollama app running in the background while you work.
+## 7. Dataset Acquisition
 
-**Option B — Google Gemini (free tier, needs internet)**
-1. Go to https://aistudio.google.com, sign in, and click **Get API key**. Copy the key.
-2. Open the `.env` file and set:
-   ```
-   LLM_BACKEND=gemini
-   GEMINI_API_KEY=paste-your-key-here
-   ```
-3. If you later see errors containing `429`, you are going too fast. Lower `GEMINI_RPM=8` to `GEMINI_RPM=4`.
+Project B uses the NYC 311 Service Requests dataset.
 
-### Step 2. Download the real NYC 311 data (about 300,000 rows, roughly 10–20 minutes)
+Source:
+
+https://data.cityofnewyork.us/
+
+Dataset identifier:
+
+```text
+erm2-nwe9
+```
+
+Download the sampled 2023 dataset:
+
 ```bash
 python -m project_b.download --random-days 60 --per-day 5000
 ```
-When it finishes, you have the file `project_b/data/nyc311_2023.csv`. From now on, the project uses this real data automatically.
 
-### Step 3. Let the AI write the tax rules (needed for "implementation C")
-Run these three lines one by one:
-```bash
-python -m project_a.compiler compile --fy 2024-25
-python -m project_a.compiler review  --fy 2024-25
-python -m project_a.compiler approve --fy 2024-25
-```
-- `review` prints the differences between the AI's rules and the hand-written rules.
-- **Before you approve, write down every difference.** You need them for `AI_USAGE.md` and `RESULTS_A.md`.
+The dataset is stored at:
 
-Then do the same for the new tax year:
-```bash
-python -m project_a.compiler compile --fy 2025-26
-python -m project_a.compiler review  --fy 2025-26
-python -m project_a.compiler approve --fy 2025-26
+```text
+project_b/data/nyc311_2023.csv
 ```
 
-### Step 4. Run everything with AI
+The experimental dataset contains 300,000 records and 16 columns.
+
+A synthetic dataset is available as a fallback for development and offline testing when the real dataset is unavailable. Synthetic-data results should be distinguished from real-data experimental results.
+
+Datasets are excluded from version control and can be acquired or generated locally.
+
+## 8. Running the Project
+
+### Deterministic Evaluation
+
+Execute both projects without external LLM calls:
+
+```bash
+python run_all.py
+```
+
+Execute individual projects:
+
+```bash
+python run_all.py --only a
+```
+
+```bash
+python run_all.py --only b
+```
+
+### LLM-Enabled Evaluation
+
+After configuring an LLM backend:
+
 ```bash
 python run_all.py --llm
 ```
-This can take **30–90 minutes** (the AI is slow). Leave the Terminal open.
-If you run it again, it is fast, because AI answers are saved in the `.llm_cache` folder.
 
-### Step 5. Check 30 cases against the government calculator (by hand, about 1–2 hours)
-1. Open `project_a/tests/official_checks.csv` in Excel or Numbers.
-2. For each row, enter the numbers into the official Income Tax Department tax calculator (incometaxindia.gov.in).
-3. Type the calculator's answers into the `official_old` and `official_new` columns. Save the file as **CSV**.
-4. Run:
-   ```bash
-   python -m project_a.tests.check_official
-   ```
-   You want to see `30/30 checked ... 0 mismatches`.
-   If there are mismatches, those cases need fixing before you submit.
+LLM-enabled execution time depends on model latency, API rate limits, and cache availability.
 
-### Step 6. Check the tax numbers are correct
-Open `project_a/rules/fy2024_25.json` and `fy2025_26.json`. Compare the slabs, limits and rates with the official Income Tax website.
-These were typed in, not copied from the official site, so **you must check them**.
+Evaluation commands may regenerate existing result files. Recorded benchmark artifacts should be preserved separately when comparing experimental runs.
 
----
+## 9. Project A: Tax Computation System
 
-## PART 3 — Before you submit
+### Supported Financial Years
 
-1. **Copy the tables** from `project_a/results/` and `project_b/results/` into:
-   - `RESULTS_A.md`
-   - `RESULTS_B.md`
-   - `DECISION_MATRIX.md`
+- FY 2024-25
+- FY 2025-26
 
-   Replace every `TODO`.
-2. **Fill in `AI_USAGE.md`.** Include one real place where the AI was wrong (the `review` step in Part 2 Step 3 is the easiest source).
-3. **Write the times for the law change** in `RESULTS_A.md`: how many minutes it took to update each of the three versions.
-4. **Put it on GitHub as a PRIVATE repo:**
-   ```bash
-   git init
-   git add .
-   git commit -m "Rules vs LLMs take-home"
-   ```
-   Then on github.com:
-   1. Click **New repository**, name it, and choose **Private**. Do **not** add a README.
-   2. Run the two commands GitHub shows you (`git remote add …` and `git push …`).
-   3. Go to **Settings → Collaborators** and add the hiring team.
+### Core Features
 
-   Your `.env` file (with your API key) is **never** uploaded; `.gitignore` blocks it.
-5. **Read every file.** In the interview they will ask you to change the code live.
+- Old and new tax regime computation.
+- Financial-year-specific tax slabs.
+- Age-dependent exemption limits.
+- Standard deductions.
+- House Rent Allowance exemptions.
+- Supported deductions under Sections 80C, 80CCD(1B), and 80D.
+- Supported home loan interest deductions.
+- Section 87A rebates.
+- Surcharge and marginal relief calculations.
+- Health and education cess.
+- Statutory rounding.
+- Structured tax breakdowns.
+- Financial-year consistency validation.
+- Natural language input extraction.
+- Clarification of incomplete or ambiguous information.
 
----
+### Interactive Tax Calculator
 
-## If something goes wrong
+```bash
+python -m project_a.app
+```
 
-| You see | Do this |
+Example input:
+
+```text
+I am 28 years old, earn 15 lakh annually,
+and invest 1.5 lakh in PPF.
+```
+
+The application extracts relevant financial information, requests clarification where necessary, and computes tax under both regimes.
+
+### Rule Compilation
+
+The rule compiler converts natural language tax provisions into structured JSON configurations.
+
+For FY 2024-25:
+
+```bash
+python -m project_a.compiler compile --fy 2024-25
+python -m project_a.compiler review --fy 2024-25
+python -m project_a.compiler approve --fy 2024-25
+```
+
+For FY 2025-26:
+
+```bash
+python -m project_a.compiler compile --fy 2025-26
+python -m project_a.compiler review --fy 2025-26
+python -m project_a.compiler approve --fy 2025-26
+```
+
+The review stage exposes differences between generated and reference rules. Approval enables deterministic execution of the compiled configuration.
+
+Schema validation and approval do not independently establish statutory correctness. Generated rules require substantive review before operational use.
+
+### Calculator Reference Checks
+
+The reference comparison records are stored in:
+
+```text
+project_a/tests/official_checks.csv
+```
+
+Execute the comparison:
+
+```bash
+python -m project_a.tests.check_official
+```
+
+The script compares saved reference values against expected tax amounts. It does not automatically retrieve or independently verify values from the government calculator.
+
+Official calculator:
+
+https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calculator
+
+## 10. Project A: Experimental Results
+
+The deterministic implementations were evaluated against 418 generated test cases across two financial years.
+
+### Tax Computation Accuracy
+
+| Implementation | FY 2024-25 | FY 2025-26 |
+|---|---:|---:|
+| Hand-written rules | 100% | 100% |
+| Query-time LLM | 20.0% | 23.3% |
+| LLM-compiled rules | 100% | 100% |
+
+The deterministic implementations were evaluated on 207 and 211 cases respectively. The query-time LLM was evaluated on a smaller sample of 30 cases per financial year.
+
+Accuracy represents agreement with the project test oracle rather than independently certified statutory correctness.
+
+### Mean Execution Latency
+
+| Implementation | FY 2024-25 | FY 2025-26 |
+|---|---:|---:|
+| Hand-written rules | 0.02 ms | 0.02 ms |
+| Query-time LLM | 4066.19 ms | 5934.74 ms |
+| LLM-compiled rules | 0.09 ms | 0.05 ms |
+
+### Natural Language Processing
+
+| Method | Development-set accuracy |
+|---|---:|
+| Initial rule-based parser | 98% |
+| LLM-based parser | 94% |
+| Initial hybrid parser | 96% |
+| Refined rule-based parser | 100% |
+
+The refined rule-based parser correctly handled all 16 clarification cases in the 50-description development set.
+
+An additional 12-case evaluation initially achieved 91.67% accuracy. The identified CTC ambiguity was subsequently addressed through an explicit clarification mechanism. The original evaluation is preserved for transparency.
+
+### Financial-Year Consistency
+
+Applying FY 2024-25 rules to FY 2025-26 inputs produced:
+
+- Accuracy: 39.3%.
+- Silent incorrect results: 128.
+
+The engine includes a financial-year consistency guard to prevent accidental execution with stale rules. An explicit override supports controlled stale-rule experiments.
+
+## 11. Project B: Data Quality Framework
+
+### Supported Anomaly Categories
+
+| Category | Detection approach |
 |---|---|
-| `No module named ...` | You forgot to turn on `.venv`. Run `source .venv/bin/activate` (and be in the project folder) |
-| `command not found: python` | Use `python3` instead of `python` |
-| `skip B: no LLM backend reachable` | The AI is off. Check `LLM_BACKEND` in `.env`, and if using Ollama, make sure the app is open |
-| `skip C: ... has not been reviewed` | Do Part 2 Step 3 (compile → review → approve) |
-| `skip C: No such file` | Same as above. The AI rules have not been made yet |
-| `429` / `RESOURCE_EXHAUSTED` | Gemini free limit hit. Wait a few minutes, or lower `GEMINI_RPM` in `.env` |
-| Download stops with an error | Run the download command again |
-| `synthetic stand-in data` warning | You have not downloaded the real data. Do Part 2 Step 2 |
+| Renamed or dropped columns | Rules and statistics |
+| Column type changes | Rules |
+| Date format inconsistencies | Rules |
+| Swapped latitude and longitude | Rules |
+| Exact duplicates | Rules |
+| Near duplicates | Statistics |
+| Agency-specific null spikes | Statistics |
+| Invalid date ordering | Rules |
+| ZIP and borough inconsistencies | Rules |
+| Complaint and descriptor inconsistencies | Rules |
+| Resolution and status contradictions | Statistics |
+| Personal data in free-text fields | Statistics |
 
----
+The routing configuration is defined in:
 
-## What is finished and what is not
+```text
+project_b/pipeline_config.json
+```
 
-**✅ Finished (code is written):**
-- Tax calculator in 3 versions: hand-written rules, AI at question time, AI-written rules
-- 418 test cases, 50 plain-language descriptions, and the text reader that asks questions instead of guessing
-- The FY 2025-26 law change in the hand-written rules
-- Data checker: fake practice data, real-data downloader, 12 kinds of data errors, 3 types of checkers, combined pipeline, cost projection
-- One command to run everything: `run_all.py`
+LLM-based detection remains available for comparative experiments and configurable review workflows.
 
-**❌ Not done yet (you must do it):**
-- Real measurements (Parts 1 and 2)
-- Running the AI parts (Part 2)
-- The 30 official calculator checks (Part 2 Step 5)
-- Checking the tax numbers against official sources (Part 2 Step 6)
-- Filling in the TODOs in the 4 result files (Part 3)
-- The GitHub upload (Part 3)
-- Unit tests (left out on purpose)
+### Execute the Hybrid Pipeline
 
----
+```bash
+python -m project_b.pipeline
+```
 
-## Where things are
+### Generate Scale and Cost Projections
 
-| Folder / file | What it is |
+```bash
+python -m project_b.scale
+```
+
+## 12. Project B: Experimental Results
+
+### Optimized Pipeline
+
+| Metric | Recorded result |
+|---|---:|
+| Dataset size | 300,000 records |
+| Benchmark records processed | 130,400 |
+| Corruption categories | 12 |
+| Batch detection rate | 100% |
+| Execution time | 12.06 seconds |
+| Processing throughput | 10,811 rows/second |
+| LLM API calls | 0 |
+| LLM API cost | USD 0 |
+
+A subsequent execution reproduced the same detection results with a runtime of approximately 12.51 seconds.
+
+### Row-Level Detection
+
+| Anomaly category | Recall |
+|---|---:|
+| Date format inconsistencies | 100% |
+| Swapped coordinates | 100% |
+| Exact duplicates | 100% |
+| Near duplicates | 89.5% |
+| Null spikes | 100% |
+| Invalid date ordering | 100% |
+| ZIP and borough inconsistencies | 100% |
+| Complaint and descriptor inconsistencies | 100% |
+| Resolution and status contradictions | 90.0% |
+| Personal data detection | 100% |
+
+Schema and column-type anomalies are evaluated at batch level.
+
+The reported detection metrics are based on controlled corruption-injection experiments. They do not establish equivalent accuracy on all naturally occurring anomalies.
+
+### Pipeline Optimization
+
+| Metric | LLM-enabled baseline | Optimized pipeline |
+|---|---:|---:|
+| Records processed | 130,400 | 130,400 |
+| Execution time | 282.78 s | 12.06 s |
+| Throughput | 461 rows/s | 10,811 rows/s |
+| LLM calls | 50 | 0 |
+| Resolution anomaly recall | 1.5% | 90.0% |
+| Personal data recall | 64.0% | 100% |
+| Projected monthly cost | USD 298 | USD 2 |
+
+The optimized pipeline achieved approximately 23.4 times higher throughput by removing synchronous LLM confirmation from selected anomaly detection paths.
+
+This optimization increases false-alarm rates for some anomaly categories. The resulting trade-offs are documented in RESULTS_B.md.
+
+Monthly costs are modeled estimates for processing 50 million records per day, rather than measured production infrastructure expenses.
+
+## 13. Design Principles
+
+The system adopts the following architectural principles:
+
+- Deterministic execution for explicitly defined computational requirements.
+- Structured and versioned rule configurations.
+- Separation of rule generation from rule execution.
+- Input validation before financial computation.
+- Clarification instead of unsupported assumptions.
+- Statistical methods for distribution-dependent anomalies.
+- Selective use of LLMs for semantic interpretation.
+- Reproducible evaluation using controlled test cases.
+- Explicit measurement of accuracy, latency, throughput, and cost.
+- Preservation of baseline results for comparative analysis.
+
+## 14. Limitations
+
+### Tax Computation
+
+- The tax engine covers a defined subset of salaried individual taxation.
+- Generated test cases and the reference oracle may share assumptions.
+- Complete statutory verification requires independent review of applicable provisions.
+- Natural language extraction may encounter unsupported or ambiguous financial descriptions.
+- Query-time LLM results depend on model behavior and configuration.
+
+### Data Quality Detection
+
+- Injected corruptions may not represent every production anomaly.
+- Statistical detectors depend on reference data quality.
+- Semantic detectors can produce false positives.
+- Personal data detection does not guarantee identification of every sensitive-data category.
+- The optimized pipeline bypasses the synchronous LLM confirmation bottleneck rather than correcting its underlying candidate-budget behavior.
+- Scale and cost projections exclude several production infrastructure and operational expenses.
+
+## 15. Troubleshooting
+
+| Issue | Resolution |
 |---|---|
-| `run_all.py` | Runs everything |
-| `.env` | Your settings (which AI to use, API key) |
-| `project_a/` | Tax calculator |
-| `project_a/rules/` | Hand-written tax rules (one file per year) |
-| `project_a/rule_text/` | Tax rules in plain text (the AI reads these) |
-| `project_a/compiled/` | Tax rules written by the AI (empty until Part 2 Step 3) |
-| `project_a/tests/` | Test cases, descriptions, official-check sheet |
-| `project_b/` | Data checker |
-| `project_b/data/` | The NYC data (downloaded or fake) |
-| `project_b/pipeline_config.json` | Which checker is used for which problem |
-| `*/results/` | All output tables appear here after running |
-| `RESULTS_A.md`, `RESULTS_B.md`, `DECISION_MATRIX.md`, `AI_USAGE.md` | Submission documents to fill in |
+| Missing Python dependency | Activate the virtual environment and install requirements |
+| LLM backend unavailable | Verify backend configuration and service availability |
+| Gemini rate-limit error | Reduce GEMINI_RPM or retry after the rate-limit window |
+| Compiled rules unavailable | Execute the compilation and review workflow |
+| Dataset unavailable | Execute the dataset download command |
+| Synthetic dataset warning | Acquire the real NYC 311 dataset for real-data evaluation |
+| Financial-year mismatch | Select the appropriate financial-year rule configuration |
+
+API credentials, virtual environments, local caches, downloaded datasets, and generated binary artifacts are excluded from version control.
+
+## 16. Documentation
+
+| Document | Description |
+|---|---|
+| [RESULTS_A.md](RESULTS_A.md) | Tax computation experiments and evaluation |
+| [RESULTS_B.md](RESULTS_B.md) | Data quality experiments and pipeline analysis |
+| [DECISION_MATRIX.md](DECISION_MATRIX.md) | Comparative architectural decisions |
+| [AI_USAGE.md](AI_USAGE.md) | AI-assisted development methodology and technical verification |
+| [Project A Results](project_a/results/) | Tax computation benchmark artifacts |
+| [Project B Results](project_b/results/) | Data quality benchmark artifacts |
+| [LLM Baseline](project_b/results/baseline_llm/) | Original LLM-enabled pipeline measurements |
+
+## 17. Conclusion
+
+The experimental results demonstrate that deterministic systems provide substantial advantages for explicitly defined computational tasks, particularly in accuracy, consistency, latency, and operational cost.
+
+Statistical methods complement deterministic rules when detecting distribution-dependent and less explicitly defined anomalies.
+
+LLMs provide useful capabilities for natural language interpretation, structured rule generation, and semantic analysis. However, their integration requires careful validation and evaluation.
+
+A hybrid architecture that combines deterministic execution, statistical detection, and selective LLM integration provides a practical balance between reliability, flexibility, explainability, and computational efficiency.
