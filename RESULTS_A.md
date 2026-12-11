@@ -46,6 +46,7 @@ complete statutory references remains necessary.
 | P95 latency (ms) | 0.03 | 6100.67 | 0.12 |
 | Determinism | 5/5 | 4/5 | 5/5 |
 | Estimated cost / 1000 calls | $0 | $3.2638 | $0 |
+| Traceability | 100% | 100% | 100% |
 
 ### FY 2025-26
 
@@ -59,6 +60,7 @@ complete statutory references remains necessary.
 | P95 latency (ms) | 0.03 | 14305.82 | 0.06 |
 | Determinism | 5/5 | 4/5 | 5/5 |
 | Estimated cost / 1000 calls | $0 | $3.0671 | $0 |
+| Traceability | 100% | 97% | 100% |
 
 Accuracy measures agreement with the existing test
 oracle, not proof of universal statutory correctness.
@@ -72,11 +74,11 @@ repeated executions per case.
 
 ## 4. Natural Language Parsing
 
-| Approach | Original accuracy | Clarifications | Incorrect guesses |
-|---|---:|---:|---:|
-| Rules | 98% | 16/16 | 0 |
-| LLM | 94% | 15/16 | 1 |
-| Hybrid | 96% | 15/16 | 1 |
+| Approach | Original accuracy | Clarifications | Incorrect guesses | Mean latency |
+|---|---:|---:|---:|---:|
+| Rules | 98% | 16/16 | 0 | 0.3 ms |
+| LLM | 94% | 15/16 | 1 | 8611.5 ms |
+| Hybrid | 96% | 15/16 | 1 | 0.3 ms |
 
 ### Parser Improvements
 
@@ -127,6 +129,16 @@ parameters to change without rewriting the engine.
 Observed LLM compilation time was approximately
 4.8 seconds per financial year, excluding human
 review and verification time.
+
+### Implementation Change Log
+
+| Implementation | Change mechanism | Recorded update time |
+|---|---|---|
+| Hand-coded rules | Update versioned tax configuration | Not separately measured |
+| Query-time LLM | Supply updated financial-year rule text | Not separately measured |
+| LLM-compiled rules | Compile and review updated rule configuration | Approximately 4.8 seconds for compilation; total review time not measured |
+
+Compilation time excludes human review and statutory verification.
 
 ## 6. Stale Rules Experiment
 
@@ -179,6 +191,32 @@ compilation, but deterministic code for final
 financial calculations.
 
 Compiled rules require human review before activation.
+
+### Deployment for 100,000 Users
+
+Deploy the deterministic tax engine behind a stateless
+API with horizontally scalable workers. Keep approved
+rule versions immutable and select the appropriate
+version using the requested financial year.
+
+Use rule-based parsing as the default extraction layer.
+Invoke an LLM only for unresolved language extraction,
+subject to deterministic validation and clarification.
+
+The measured tax-engine latency excludes networking,
+authentication and other service overhead. Production
+capacity requires separate load testing.
+
+### Annual Budget Update Strategy
+
+1. Obtain the updated official statutory provisions.
+2. Create a separate financial-year rule configuration.
+3. Compile candidate rules where appropriate.
+4. Review numerical and statutory differences.
+5. Add regression cases around changed thresholds.
+6. Verify representative cases against official references.
+7. Approve and activate the new rule version.
+8. Preserve previous versions for historical calculations.
 
 ## 9. Limitations
 

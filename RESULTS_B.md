@@ -88,8 +88,29 @@ LLM row-level results were measured on sampled
 records and are not directly comparable with
 full-batch detector coverage.
 
-Detailed results are available in the generated
-detection tables.
+### Complete Benchmark Evidence
+
+The complete per-problem measurements are available in
+[Detection Benchmark](project_b/results/detection_table.md).
+
+This table contains all 36 detector-category combinations,
+including batch detection, row recall, false-alarm rates,
+raw-data alert rates, throughput, estimated cost per
+million rows and example explanations.
+
+| Detector | Throughput | Estimated cost per million rows |
+|---|---:|---:|
+| Rules | 38,106 rows/s | $0.0004 |
+| Statistics | 15,164 rows/s | $0.0009 |
+| LLM: schema detection | 293 rows/s | $0.2641 |
+| LLM: exact duplicates | 3 rows/s | $76.4435 |
+| LLM: near duplicates | 3 rows/s | $30.6380 |
+
+LLM measurements depend on the sampling strategy,
+request latency and modeled token prices.
+
+Real-data profiling counts and examples are available in
+[Data Profile](project_b/results/profile.md).
 
 ## 5. Hybrid Pipeline
 
@@ -148,6 +169,21 @@ The original LLM candidate-budget implementation
 remains a limitation. The optimized configuration
 bypasses rather than repairs that behavior.
 
+### Reproducibility and Benchmark Variation
+
+A subsequent local real-data pipeline execution processed
+130,400 rows in 12.514 seconds at approximately 10,420
+rows per second, with zero LLM calls.
+
+The original benchmark remains the basis of the reported
+optimization comparison.
+
+Supporting artifacts:
+
+- [Optimized pipeline results](project_b/results/pipeline_table.md)
+- [Initial LLM pipeline results](project_b/results/baseline_llm/pipeline_table.md)
+- [Initial pipeline summary](project_b/results/baseline_llm/pipeline_summary.json)
+
 ## 7. Production Scale Projection
 
 Target workload:
@@ -191,6 +227,29 @@ LLMs should assist contextual interpretation and
 explanation rather than block deterministic alerts.
 
 Unreviewed candidates should remain visible.
+
+### Multi-Customer Production Design
+
+Maintain customer-specific schema definitions, business
+constraints and statistical reference profiles.
+
+Partition incoming workloads by customer and process
+batches through independently scalable validation workers.
+
+Use queues to absorb peak traffic and prevent slow
+semantic reviews from blocking deterministic checks.
+
+Maintain separate alert severity, confidence and review
+status. Preserve unreviewed candidates instead of
+silently discarding them when review budgets are exhausted.
+
+Monitor processing latency, queue depth, false alarms,
+schema drift and statistical reference drift per customer.
+
+At production scale, introduce bounded review budgets,
+customer-level isolation, retry policies and backpressure.
+These are proposed architectural extensions rather than
+features validated by the current laptop benchmark.
 
 ## 9. Limitations
 
