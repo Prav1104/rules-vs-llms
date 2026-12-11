@@ -1,0 +1,5066 @@
+[
+ {
+  "id": "2025-26-000",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 474990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-001",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 475000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-002",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 475010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-003",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 476000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-004",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 874990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 80600.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-005",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 875000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 80600.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-006",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 875010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 80600.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-007",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 876000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 80810.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-008",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1274990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 187200.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-009",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1275000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 187200.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-010",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1275010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 187200.0,
+   "new": 10.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-011",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1276000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 187510.0,
+   "new": 1040.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-012",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1674990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 312000.0,
+   "new": 124800.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-013",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1675000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 312000.0,
+   "new": 124800.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-014",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1675010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 312000.0,
+   "new": 124800.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-015",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1676000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 312310.0,
+   "new": 125010.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-016",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 2074990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 436800.0,
+   "new": 208000.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-017",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 2075000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 436800.0,
+   "new": 208000.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-018",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 2075010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 436800.0,
+   "new": 208000.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-019",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 2076000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 437110.0,
+   "new": 208260.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-020",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 2474990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 561600.0,
+   "new": 312000.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-021",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 2475000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 561600.0,
+   "new": 312000.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-022",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 2475010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 561600.0,
+   "new": 312000.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-023",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 2476000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 561910.0,
+   "new": 312310.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-024",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1294990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 193440.0,
+   "new": 20790.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-025",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1295000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 193440.0,
+   "new": 20800.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-026",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1295010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 193440.0,
+   "new": 20810.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-027",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1296000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 193750.0,
+   "new": 21840.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-028",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1314990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 199680.0,
+   "new": 41590.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-029",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1315000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 199680.0,
+   "new": 41600.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-030",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1315010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 199680.0,
+   "new": 41610.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-031",
+  "tag": "new-slab/rebate edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 1316000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 199990.0,
+   "new": 42640.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-032",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 299990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-033",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 300000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-034",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 300010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-035",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 299990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-036",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 300000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-037",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 300010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-038",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 299990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-039",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 300000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-040",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 300010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-041",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 349990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-042",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 350000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-043",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 350010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-044",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 349990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-045",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 350000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-046",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 350010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-047",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 349990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-048",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 350000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-049",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 350010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-050",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 549990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-051",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 550000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-052",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 550010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 13000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-053",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 549990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-054",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 550000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-055",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 550010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 10400.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-056",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 549990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-057",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 550000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-058",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 550010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-059",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 1049990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 117000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-060",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 1050000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 117000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-061",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 30,
+   "basic_salary": 1050010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 117000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-062",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 1049990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 114400.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-063",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 1050000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 114400.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-064",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 65,
+   "basic_salary": 1050010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 114400.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-065",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 1049990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 104000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-066",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 1050000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 104000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-067",
+  "tag": "old-slab edge by age",
+  "input": {
+   "age": 85,
+   "basic_salary": 1050010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 104000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-068",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 5049990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 1365000.0,
+   "new": 1115400.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-069",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 5050000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 1365000.0,
+   "new": 1115400.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-070",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 5050010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 1365010.0,
+   "new": 1115400.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-071",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 5055000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 1370200.0,
+   "new": 1116960.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-072",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 5100000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 1417000.0,
+   "new": 1149200.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-073",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 5250000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 1570140.0,
+   "new": 1295580.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-074",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 10049990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 3217500.0,
+   "new": 2942940.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-075",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 10050000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 3217500.0,
+   "new": 2942940.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-076",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 10050010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 3217510.0,
+   "new": 2942940.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-077",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 10055000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 3222700.0,
+   "new": 2944660.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-078",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 10100000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 3269500.0,
+   "new": 2977520.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-079",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 10250000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 3425500.0,
+   "new": 3133520.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-080",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 20049990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 6951750.0,
+   "new": 6664710.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-081",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 20050000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 6951750.0,
+   "new": 6664710.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-082",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 20050010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 6951760.0,
+   "new": 6664710.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-083",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 20055000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 6956950.0,
+   "new": 6666500.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-084",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 20100000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 7003750.0,
+   "new": 6699680.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-085",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 20250000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 7159750.0,
+   "new": 6855680.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-086",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 50049990,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 19256250.0,
+   "new": 18944250.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-087",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 50050000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 19256250.0,
+   "new": 18944250.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-088",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 50050010,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 19256260.0,
+   "new": 18944250.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-089",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 50055000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 19261450.0,
+   "new": 18946200.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-090",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 50100000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 19308250.0,
+   "new": 18963750.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-091",
+  "tag": "surcharge/marginal relief edge",
+  "input": {
+   "age": 30,
+   "basic_salary": 50250000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 19464250.0,
+   "new": 19022250.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-092",
+  "tag": "80C cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 149999,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 117000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-093",
+  "tag": "80C cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 117000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-094",
+  "tag": "80C cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 150001,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 117000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-095",
+  "tag": "80C cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 300000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 117000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-096",
+  "tag": "80CCD(1B) cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 49999,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 148200.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-097",
+  "tag": "80CCD(1B) cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 148200.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-098",
+  "tag": "80CCD(1B) cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50001,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 148200.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-099",
+  "tag": "80D self (senior cap)",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 25000,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 156000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-100",
+  "tag": "80D self (senior cap)",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 30000,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 156000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-101",
+  "tag": "80D self (senior cap)",
+  "input": {
+   "age": 62,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 30000,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 151840.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-102",
+  "tag": "80D self (senior cap)",
+  "input": {
+   "age": 62,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 60000,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 145600.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-103",
+  "tag": "80D parents (senior cap)",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 25000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 156000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-104",
+  "tag": "80D parents (senior cap)",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 40000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 156000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-105",
+  "tag": "80D parents (senior cap)",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 40000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 151320.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-106",
+  "tag": "80D parents (senior cap)",
+  "input": {
+   "age": 30,
+   "basic_salary": 1200000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 60000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 148200.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-107",
+  "tag": "24(b) cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1500000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 199999,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 195000.0,
+   "new": 97500.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-108",
+  "tag": "24(b) cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1500000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 195000.0,
+   "new": 97500.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-109",
+  "tag": "24(b) cap",
+  "input": {
+   "age": 30,
+   "basic_salary": 1500000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 195000.0,
+   "new": 97500.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-110",
+  "tag": "HRA - actual HRA binds",
+  "input": {
+   "age": 30,
+   "basic_salary": 600000,
+   "hra_received": 100000,
+   "other_salary": 0,
+   "rent_paid": 400000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 23400.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-111",
+  "tag": "HRA - rent-10% binds",
+  "input": {
+   "age": 30,
+   "basic_salary": 600000,
+   "hra_received": 300000,
+   "other_salary": 0,
+   "rent_paid": 150000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 67080.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-112",
+  "tag": "HRA - % of basic binds",
+  "input": {
+   "age": 30,
+   "basic_salary": 400000,
+   "hra_received": 300000,
+   "other_salary": 0,
+   "rent_paid": 500000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-113",
+  "tag": "HRA - rent below 10% basic",
+  "input": {
+   "age": 30,
+   "basic_salary": 600000,
+   "hra_received": 200000,
+   "other_salary": 0,
+   "rent_paid": 50000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 65000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-114",
+  "tag": "HRA - actual HRA binds",
+  "input": {
+   "age": 30,
+   "basic_salary": 600000,
+   "hra_received": 100000,
+   "other_salary": 0,
+   "rent_paid": 400000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 23400.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-115",
+  "tag": "HRA - rent-10% binds",
+  "input": {
+   "age": 30,
+   "basic_salary": 600000,
+   "hra_received": 300000,
+   "other_salary": 0,
+   "rent_paid": 150000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 67080.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-116",
+  "tag": "HRA - % of basic binds",
+  "input": {
+   "age": 30,
+   "basic_salary": 400000,
+   "hra_received": 300000,
+   "other_salary": 0,
+   "rent_paid": 500000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-117",
+  "tag": "HRA - rent below 10% basic",
+  "input": {
+   "age": 30,
+   "basic_salary": 600000,
+   "hra_received": 200000,
+   "other_salary": 0,
+   "rent_paid": 50000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 65000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-118",
+  "tag": "zero income",
+  "input": {
+   "age": 30,
+   "basic_salary": 0,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-119",
+  "tag": "below standard deduction",
+  "input": {
+   "age": 30,
+   "basic_salary": 40000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-120",
+  "tag": "deductions exceed income",
+  "input": {
+   "age": 30,
+   "basic_salary": 300000,
+   "hra_received": 0,
+   "other_salary": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-121",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 150000,
+   "hra_received": 0,
+   "other_salary": 225000,
+   "rent_paid": 240000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-122",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 430000,
+   "hra_received": 0,
+   "other_salary": 275000,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-123",
+  "tag": "random profile",
+  "input": {
+   "age": 84,
+   "basic_salary": 40000,
+   "hra_received": 20000,
+   "other_salary": 275000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-124",
+  "tag": "random profile",
+  "input": {
+   "age": 80,
+   "basic_salary": 430000,
+   "hra_received": 215000,
+   "other_salary": 400000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-125",
+  "tag": "random profile",
+  "input": {
+   "age": 80,
+   "basic_salary": 2450000,
+   "hra_received": 980000,
+   "other_salary": 175000,
+   "rent_paid": 240000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 784160.0,
+   "new": 664560.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-126",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 1850000,
+   "hra_received": 925000,
+   "other_salary": 475000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 0,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 732160.0,
+   "new": 553800.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-127",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 20000,
+   "hra_received": 10000,
+   "other_salary": 175000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-128",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 80000,
+   "hra_received": 32000,
+   "other_salary": 275000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-129",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 70000,
+   "hra_received": 35000,
+   "other_salary": 0,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-130",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 60000,
+   "hra_received": 24000,
+   "other_salary": 425000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-131",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 120000,
+   "hra_received": 48000,
+   "other_salary": 100000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-132",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 310000,
+   "hra_received": 155000,
+   "other_salary": 425000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 15000,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-133",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 1900000,
+   "hra_received": 0,
+   "other_salary": 175000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 344760.0,
+   "new": 208000.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-134",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 60000,
+   "hra_received": 0,
+   "other_salary": 300000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-135",
+  "tag": "random profile",
+  "input": {
+   "age": 80,
+   "basic_salary": 660000,
+   "hra_received": 264000,
+   "other_salary": 225000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 35360.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-136",
+  "tag": "random profile",
+  "input": {
+   "age": 84,
+   "basic_salary": 520000,
+   "hra_received": 260000,
+   "other_salary": 125000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 6240.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-137",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 130000,
+   "hra_received": 0,
+   "other_salary": 75000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 0,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-138",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 50000,
+   "hra_received": 20000,
+   "other_salary": 0,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-139",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 80000,
+   "hra_received": 32000,
+   "other_salary": 75000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-140",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 540000,
+   "hra_received": 270000,
+   "other_salary": 375000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 25000,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 22150.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-141",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 410000,
+   "hra_received": 164000,
+   "other_salary": 175000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-142",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 1050000,
+   "hra_received": 420000,
+   "other_salary": 50000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 25000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 193440.0,
+   "new": 100620.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-143",
+  "tag": "random profile",
+  "input": {
+   "age": 32,
+   "basic_salary": 260000,
+   "hra_received": 0,
+   "other_salary": 425000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-144",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 300000,
+   "hra_received": 120000,
+   "other_salary": 350000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-145",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 1240000,
+   "hra_received": 620000,
+   "other_salary": 500000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 0,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 380850.0,
+   "new": 282100.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-146",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 1570000,
+   "hra_received": 628000,
+   "other_salary": 350000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 379080.0,
+   "new": 334780.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-147",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 510000,
+   "hra_received": 0,
+   "other_salary": 300000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 43160.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-148",
+  "tag": "random profile",
+  "input": {
+   "age": 80,
+   "basic_salary": 540000,
+   "hra_received": 216000,
+   "other_salary": 400000,
+   "rent_paid": 600000,
+   "metro": true,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 25000,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 65520.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-149",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 1840000,
+   "hra_received": 736000,
+   "other_salary": 200000,
+   "rent_paid": 600000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 431080.0,
+   "new": 405910.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-150",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 2200000,
+   "hra_received": 0,
+   "other_salary": 125000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 375960.0,
+   "new": 273000.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-151",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 680000,
+   "hra_received": 340000,
+   "other_salary": 350000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 94220.0,
+   "new": 77220.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-152",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 310000,
+   "hra_received": 124000,
+   "other_salary": 500000,
+   "rent_paid": 240000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 0,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 18720.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-153",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 140000,
+   "hra_received": 0,
+   "other_salary": 175000,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-154",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 380000,
+   "hra_received": 0,
+   "other_salary": 250000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-155",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 280000,
+   "hra_received": 0,
+   "other_salary": 75000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 25000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-156",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 500000,
+   "hra_received": 250000,
+   "other_salary": 250000,
+   "rent_paid": 240000,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-157",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 340000,
+   "hra_received": 136000,
+   "other_salary": 275000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-158",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 70000,
+   "hra_received": 0,
+   "other_salary": 425000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-159",
+  "tag": "random profile",
+  "input": {
+   "age": 32,
+   "basic_salary": 350000,
+   "hra_received": 0,
+   "other_salary": 150000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-160",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 2460000,
+   "hra_received": 984000,
+   "other_salary": 275000,
+   "rent_paid": 600000,
+   "metro": true,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 761280.0,
+   "new": 700130.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-161",
+  "tag": "random profile",
+  "input": {
+   "age": 32,
+   "basic_salary": 1930000,
+   "hra_received": 772000,
+   "other_salary": 500000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 575640.0,
+   "new": 538820.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-162",
+  "tag": "random profile",
+  "input": {
+   "age": 84,
+   "basic_salary": 100000,
+   "hra_received": 50000,
+   "other_salary": 375000,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-163",
+  "tag": "random profile",
+  "input": {
+   "age": 32,
+   "basic_salary": 30000,
+   "hra_received": 15000,
+   "other_salary": 400000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 0,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-164",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 50000,
+   "hra_received": 25000,
+   "other_salary": 50000,
+   "rent_paid": 240000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-165",
+  "tag": "random profile",
+  "input": {
+   "age": 84,
+   "basic_salary": 950000,
+   "hra_received": 475000,
+   "other_salary": 25000,
+   "rent_paid": 0,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 136760.0,
+   "new": 89700.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-166",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 20000,
+   "hra_received": 0,
+   "other_salary": 350000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-167",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 1890000,
+   "hra_received": 945000,
+   "other_salary": 75000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 605280.0,
+   "new": 447720.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-168",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 420000,
+   "hra_received": 168000,
+   "other_salary": 75000,
+   "rent_paid": 600000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-169",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 130000,
+   "hra_received": 65000,
+   "other_salary": 425000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 0,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-170",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 130000,
+   "hra_received": 0,
+   "other_salary": 475000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 15000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-171",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 440000,
+   "hra_received": 0,
+   "other_salary": 250000,
+   "rent_paid": 240000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 31720.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-172",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 590000,
+   "hra_received": 0,
+   "other_salary": 325000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 39000.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-173",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 430000,
+   "hra_received": 172000,
+   "other_salary": 375000,
+   "rent_paid": 600000,
+   "metro": true,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-174",
+  "tag": "random profile",
+  "input": {
+   "age": 32,
+   "basic_salary": 510000,
+   "hra_received": 0,
+   "other_salary": 275000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 15000,
+   "health_ins_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-175",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 30000,
+   "hra_received": 12000,
+   "other_salary": 25000,
+   "rent_paid": 240000,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 0,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-176",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 60000,
+   "hra_received": 0,
+   "other_salary": 125000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-177",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 980000,
+   "hra_received": 0,
+   "other_salary": 150000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 70720.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-178",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 1260000,
+   "hra_received": 0,
+   "other_salary": 475000,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 237120.0,
+   "new": 137280.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-179",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 60000,
+   "hra_received": 30000,
+   "other_salary": 400000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-180",
+  "tag": "random profile",
+  "input": {
+   "age": 84,
+   "basic_salary": 380000,
+   "hra_received": 152000,
+   "other_salary": 450000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 74260.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-181",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 240000,
+   "hra_received": 120000,
+   "other_salary": 25000,
+   "rent_paid": 600000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-182",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 1900000,
+   "hra_received": 760000,
+   "other_salary": 25000,
+   "rent_paid": 600000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 0,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 378040.0,
+   "new": 377520.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-183",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 550000,
+   "hra_received": 275000,
+   "other_salary": 475000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 0,
+   "health_ins_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 111280.0,
+   "new": 26000.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-184",
+  "tag": "random profile",
+  "input": {
+   "age": 84,
+   "basic_salary": 790000,
+   "hra_received": 395000,
+   "other_salary": 475000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 15000,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 139570.0,
+   "new": 122460.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-185",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 120000,
+   "hra_received": 0,
+   "other_salary": 450000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-186",
+  "tag": "random profile",
+  "input": {
+   "age": 32,
+   "basic_salary": 150000,
+   "hra_received": 75000,
+   "other_salary": 200000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-187",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 420000,
+   "hra_received": 0,
+   "other_salary": 450000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 28080.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-188",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 150000,
+   "hra_received": 75000,
+   "other_salary": 125000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-189",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 1500000,
+   "hra_received": 600000,
+   "other_salary": 475000,
+   "rent_paid": 0,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 40000,
+   "health_ins_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 561600.0,
+   "new": 343200.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-190",
+  "tag": "random profile",
+  "input": {
+   "age": 84,
+   "basic_salary": 600000,
+   "hra_received": 300000,
+   "other_salary": 350000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 107120.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-191",
+  "tag": "random profile",
+  "input": {
+   "age": 32,
+   "basic_salary": 560000,
+   "hra_received": 224000,
+   "other_salary": 475000,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 41080.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-192",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 140000,
+   "hra_received": 0,
+   "other_salary": 500000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-193",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 1360000,
+   "hra_received": 680000,
+   "other_salary": 250000,
+   "rent_paid": 0,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 442000.0,
+   "new": 263900.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-194",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 1410000,
+   "hra_received": 0,
+   "other_salary": 250000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 237640.0,
+   "new": 122460.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-195",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 160000,
+   "hra_received": 80000,
+   "other_salary": 25000,
+   "rent_paid": 0,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 0,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-196",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 50000,
+   "hra_received": 20000,
+   "other_salary": 300000,
+   "rent_paid": 600000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-197",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 380000,
+   "hra_received": 0,
+   "other_salary": 425000,
+   "rent_paid": 600000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 40000,
+   "health_ins_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 24440.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-198",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 400000,
+   "hra_received": 200000,
+   "other_salary": 125000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 0,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-199",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 540000,
+   "hra_received": 270000,
+   "other_salary": 125000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 25000,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 17990.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-200",
+  "tag": "random profile",
+  "input": {
+   "age": 80,
+   "basic_salary": 90000,
+   "hra_received": 0,
+   "other_salary": 100000,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 55000,
+   "parents_senior": false,
+   "home_loan_interest": 150000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-201",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 2000000,
+   "hra_received": 0,
+   "other_salary": 325000,
+   "rent_paid": 120000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 15000,
+   "health_ins_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 250000,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 393120.0,
+   "new": 273000.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-202",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 140000,
+   "hra_received": 70000,
+   "other_salary": 225000,
+   "rent_paid": 0,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-203",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 1890000,
+   "hra_received": 756000,
+   "other_salary": 100000,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 25000,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 569400.0,
+   "new": 396550.0
+  },
+  "official_check": true
+ },
+ {
+  "id": "2025-26-204",
+  "tag": "random profile",
+  "input": {
+   "age": 25,
+   "basic_salary": 2800000,
+   "hra_received": 0,
+   "other_salary": 375000,
+   "rent_paid": 360000,
+   "metro": false,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 700440.0,
+   "new": 530400.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-205",
+  "tag": "random profile",
+  "input": {
+   "age": 45,
+   "basic_salary": 130000,
+   "hra_received": 52000,
+   "other_salary": 100000,
+   "rent_paid": 240000,
+   "metro": false,
+   "inv_80c": 50000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 15000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-206",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 40000,
+   "hra_received": 20000,
+   "other_salary": 25000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 200000,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 25000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-207",
+  "tag": "random profile",
+  "input": {
+   "age": 79,
+   "basic_salary": 920000,
+   "hra_received": 0,
+   "other_salary": 325000,
+   "rent_paid": 120000,
+   "metro": false,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 15000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 164320.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-208",
+  "tag": "random profile",
+  "input": {
+   "age": 58,
+   "basic_salary": 930000,
+   "hra_received": 0,
+   "other_salary": 350000,
+   "rent_paid": 360000,
+   "metro": true,
+   "inv_80c": 150000,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 0,
+   "health_ins_parents": 30000,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 132600.0,
+   "new": 5200.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-209",
+  "tag": "random profile",
+  "input": {
+   "age": 66,
+   "basic_salary": 220000,
+   "hra_received": 110000,
+   "other_salary": 175000,
+   "rent_paid": 240000,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 0,
+   "health_ins_self": 15000,
+   "health_ins_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 0.0,
+   "new": 0.0
+  },
+  "official_check": false
+ },
+ {
+  "id": "2025-26-210",
+  "tag": "random profile",
+  "input": {
+   "age": 60,
+   "basic_salary": 860000,
+   "hra_received": 344000,
+   "other_salary": 350000,
+   "rent_paid": 0,
+   "metro": true,
+   "inv_80c": 0,
+   "nps_80ccd_1b": 50000,
+   "health_ins_self": 0,
+   "health_ins_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0,
+   "fy": "2025-26"
+  },
+  "expected": {
+   "old": 256050.0,
+   "new": 105920.0
+  },
+  "official_check": true
+ }
+]

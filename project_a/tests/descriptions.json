@@ -1,0 +1,592 @@
+[
+ {
+  "text": "I am 28 years old and my salary is 12 lakh per year. No investments.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 28,
+    "basic_salary": 1200000
+   }
+  }
+ },
+ {
+  "text": "Age 35, CTC 18 LPA, I put 1.5 lakh in PPF and 50k in NPS.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 35,
+    "basic_salary": 1800000,
+    "inv_80c": 150000,
+    "nps_80ccd_1b": 50000
+   }
+  }
+ },
+ {
+  "text": "I'm 42. Salary 25 lakh. Home loan interest 2.4 lakh this year, self occupied flat.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 42,
+    "basic_salary": 2500000,
+    "home_loan_interest": 240000
+   }
+  }
+ },
+ {
+  "text": "Main 30 saal ka hoon, meri salary 1 lakh per month hai, koi investment nahi.",
+  "style": "hinglish",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 30,
+    "basic_salary": 1200000
+   }
+  }
+ },
+ {
+  "text": "Umar 45, tankhwah 20 lakh saal ki, LIC aur PPF milake 1.5 lakh, mediclaim 25000.",
+  "style": "hinglish",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 45,
+    "basic_salary": 2000000,
+    "inv_80c": 150000,
+    "health_ins_self": 25000
+   }
+  }
+ },
+ {
+  "text": "I'm 26, earn 8 LPA, I live with my parents so no rent.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 26,
+    "basic_salary": 800000,
+    "rent_paid": 0
+   }
+  }
+ },
+ {
+  "text": "62 years old, still working, salary 15 lakh, health insurance 40000 for me and wife.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 62,
+    "basic_salary": 1500000,
+    "health_ins_self": 40000
+   }
+  }
+ },
+ {
+  "text": "age 33 | ctc 30 lpa | 80c 150000 | 80ccd 50000 | home loan interest 200000",
+  "style": "terse",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 33,
+    "basic_salary": 3000000,
+    "inv_80c": 150000,
+    "nps_80ccd_1b": 50000,
+    "home_loan_interest": 200000
+   }
+  }
+ },
+ {
+  "text": "I am 29, basic 50k per month, HRA 25k per month, special allowance 25k per month. I pay rent of 30k per month in Mumbai.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 29,
+    "basic_salary": 600000,
+    "hra_received": 300000,
+    "other_salary": 300000,
+    "rent_paid": 360000,
+    "metro": true
+   }
+  }
+ },
+ {
+  "text": "I'm 31 and live in Pune. Basic 6 lakh, HRA 3 lakh, other allowances 3 lakh. Rent 20k a month.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 31,
+    "basic_salary": 600000,
+    "hra_received": 300000,
+    "other_salary": 300000,
+    "rent_paid": 240000,
+    "metro": false
+   }
+  }
+ },
+ {
+  "text": "Bhai main 27 ka hoon, Noida mein rehta hoon, basic 40k pm, HRA 20k pm, kiraya 18k mahine ka.",
+  "style": "hinglish",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 27,
+    "basic_salary": 480000,
+    "hra_received": 240000,
+    "rent_paid": 216000,
+    "metro": false
+   }
+  }
+ },
+ {
+  "text": "I am 50. Salary 60 lakh per annum. Max 80C. My parents are senior citizens and their health insurance is 55000. My own policy is 25000.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 50,
+    "basic_salary": 6000000,
+    "health_ins_parents": 55000,
+    "parents_senior": true,
+    "health_ins_self": 25000
+   }
+  }
+ },
+ {
+  "text": "Earning 1.2 crore a year, age 48, no deductions.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 48,
+    "basic_salary": 12000000
+   }
+  }
+ },
+ {
+  "text": "i am 24 yrs old fresher with 6 lpa package",
+  "style": "casual",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 24,
+    "basic_salary": 600000
+   }
+  }
+ },
+ {
+  "text": "Age: 38. Gross salary: Rs 14,50,000. PF contribution: Rs 72,000. Mediclaim for parents (both above 65): Rs 32,000.",
+  "style": "formal",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 38,
+    "basic_salary": 1450000,
+    "inv_80c": 72000,
+    "health_ins_parents": 32000,
+    "parents_senior": true
+   }
+  }
+ },
+ {
+  "text": "I'm 81 years old and get a salary of 9 lakh as a consultant employee.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 81,
+    "basic_salary": 900000
+   }
+  }
+ },
+ {
+  "text": "Mera package 15 LPA hai, age 34, ELSS mein 1 lakh dala, Delhi mein apne ghar mein rehta hoon.",
+  "style": "hinglish",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 34,
+    "basic_salary": 1500000,
+    "inv_80c": 100000,
+    "rent_paid": 0
+   }
+  }
+ },
+ {
+  "text": "I'm 36, salary is 7.75 lakh, nothing else.",
+  "style": "edge",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 36,
+    "basic_salary": 775000
+   }
+  }
+ },
+ {
+  "text": "40 yo, salary 12,75,000, opting for whichever regime is cheaper",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 40,
+    "basic_salary": 1275000
+   }
+  }
+ },
+ {
+  "text": "FY 2025-26: I'm 32, my salary is 13 lakh per year, no investments.",
+  "style": "fy-change",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 32,
+    "basic_salary": 1300000,
+    "fy": "2025-26"
+   }
+  }
+ },
+ {
+  "text": "I am 55 years old, salary 35 lakh, home loan interest 1.8 lakh, NPS 50k, 80C 1.5 lakh, health insurance 30k.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 55,
+    "basic_salary": 3500000,
+    "home_loan_interest": 180000,
+    "nps_80ccd_1b": 50000,
+    "inv_80c": 150000,
+    "health_ins_self": 30000
+   }
+  }
+ },
+ {
+  "text": "Hi! So I'm 29 🙂 working at a startup in Hyderabad, they pay me 22 LPA. no hra, no rent, nothing fancy.",
+  "style": "casual",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 29,
+    "basic_salary": 2200000,
+    "hra_received": 0
+   }
+  }
+ },
+ {
+  "text": "age 44, income 5.2 crore, 80C 1.5L",
+  "style": "terse",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 44,
+    "basic_salary": 52000000,
+    "inv_80c": 150000
+   }
+  }
+ },
+ {
+  "text": "Mai 25 saal ki hoon, 45 hazaar mahina milta hai salary, PF 21600 saal ka katta hai.",
+  "style": "hinglish",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 25,
+    "basic_salary": 540000,
+    "inv_80c": 21600
+   }
+  }
+ },
+ {
+  "text": "I'm 64, salary 11 lakh, my medical insurance premium is 52,000.",
+  "style": "edge",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 64,
+    "basic_salary": 1100000,
+    "health_ins_self": 52000
+   }
+  }
+ },
+ {
+  "text": "I earn 15 lakh a year and invest 1.5 lakh in PPF.",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "age"
+   ]
+  }
+ },
+ {
+  "text": "Age 30. I want to know my tax.",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "salary"
+   ]
+  }
+ },
+ {
+  "text": "I'm 32, CTC 20 LPA, I pay 25k rent per month in Chennai.",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "hra_received"
+   ]
+  }
+ },
+ {
+  "text": "I'm 29, salary 18 lakh including HRA of 4 lakh, rent 3 lakh a year.",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "basic_salary",
+    "metro"
+   ]
+  }
+ },
+ {
+  "text": "35 years, salary 16 LPA, parents' health insurance 40k.",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "parents_senior"
+   ]
+  }
+ },
+ {
+  "text": "I'm a senior citizen with a salary of 10 lakh.",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "age"
+   ]
+  }
+ },
+ {
+  "text": "I'm 28. Actually 30. Salary 12 lakh.",
+  "style": "contradictory",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "age"
+   ]
+  }
+ },
+ {
+  "text": "My salary is 12 lakh. Sorry, I meant 15 lakh. I'm 40.",
+  "style": "contradictory",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "total_salary"
+   ]
+  }
+ },
+ {
+  "text": "I'm 33 and live in Gurgaon, well technically I moved to Delhi last month. Basic 7L, HRA 3.5L, rent 4.2L.",
+  "style": "contradictory",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "metro",
+    "total_salary"
+   ]
+  }
+ },
+ {
+  "text": "Total salary 10 lakh, basic 8 lakh, HRA 4 lakh, age 31, rent 2 lakh in Mumbai.",
+  "style": "contradictory",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "total_salary"
+   ]
+  }
+ },
+ {
+  "text": "Bhai tax batao, 12 lakh milta hai.",
+  "style": "hinglish-incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "age"
+   ]
+  }
+ },
+ {
+  "text": "Meri age 27 hai, Bangalore mein kiraya 20k deta hoon, salary 14 lakh.",
+  "style": "hinglish-incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "hra_received"
+   ]
+  }
+ },
+ {
+  "text": "salary??",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "age",
+    "salary"
+   ]
+  }
+ },
+ {
+  "text": "I'm 45, I earn well, have a home loan and max out 80C.",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "salary"
+   ]
+  }
+ },
+ {
+  "text": "26F, 9 LPA, Kolkata, rent 12k/month, HRA 15k/month",
+  "style": "incomplete",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "basic_salary"
+   ]
+  }
+ },
+ {
+  "text": "I'm 26, 9 LPA, Kolkata, basic 36k per month, HRA 15k per month, rent 12k per month",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 26,
+    "basic_salary": 432000,
+    "hra_received": 180000,
+    "rent_paid": 144000,
+    "metro": true,
+    "other_salary": 288000
+   }
+  }
+ },
+ {
+  "text": "age 70, salary 4.5 lakh",
+  "style": "edge",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 70,
+    "basic_salary": 450000
+   }
+  }
+ },
+ {
+  "text": "I am 23, stipend turned salary, 3.6 lakh per annum",
+  "style": "edge",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 23,
+    "basic_salary": 360000
+   }
+  }
+ },
+ {
+  "text": "I'm 39, total pay 52 lakh, nothing to claim.",
+  "style": "edge",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 39,
+    "basic_salary": 5200000
+   }
+  }
+ },
+ {
+  "text": "Age 47; salary ₹2.05 crore; 80C ₹1,50,000",
+  "style": "edge",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 47,
+    "basic_salary": 20500000,
+    "inv_80c": 150000
+   }
+  }
+ },
+ {
+  "text": "Main 52 ka hoon, salary 28 lakh, home loan ka byaj 2 lakh, papa mummy ka mediclaim 48000, dono 70+ hain.",
+  "style": "hinglish",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 52,
+    "basic_salary": 2800000,
+    "home_loan_interest": 200000,
+    "health_ins_parents": 48000,
+    "parents_senior": true
+   }
+  }
+ },
+ {
+  "text": "I'm 37, salary 17 lakh, NPS 80CCD 1B 50,000, tuition fees for kids 80,000.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 37,
+    "basic_salary": 1700000,
+    "nps_80ccd_1b": 50000,
+    "inv_80c": 80000
+   }
+  }
+ },
+ {
+  "text": "I'm 30-ish, salary around 10-12 lakh.",
+  "style": "ambiguous",
+  "expected": {
+   "ready": false,
+   "ask_about": [
+    "age",
+    "total_salary"
+   ]
+  }
+ },
+ {
+  "text": "29 years old. Salary 10 lakh. I don't get HRA.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 29,
+    "basic_salary": 1000000,
+    "hra_received": 0
+   }
+  }
+ },
+ {
+  "text": "I'm 61, salary 7 lakh per year, health insurance for myself 30,000, for my 85 year old mother 45,000.",
+  "style": "plain",
+  "expected": {
+   "ready": true,
+   "fields": {
+    "age": 61,
+    "basic_salary": 700000,
+    "health_ins_self": 30000,
+    "health_ins_parents": 45000,
+    "parents_senior": true
+   }
+  }
+ }
+]

@@ -1,0 +1,26 @@
+.env
+__pycache__/
+*.pyc
+.llm_cache/
+project_b/data/*.csv
+project_b/results/reference.pkl
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env.*
+!.env.example
+
+# Local backups
+benchmark_backup/
+_to_delete/
+
+# Generated binary files
+*.pkl
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/

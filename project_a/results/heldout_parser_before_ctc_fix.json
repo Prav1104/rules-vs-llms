@@ -1,0 +1,246 @@
+{
+  "total": 12,
+  "correct": 11,
+  "accuracy_pct": 91.66666666666667,
+  "results": [
+    {
+      "case": 1,
+      "text": "I am 34. Salary 22 lakh per annum.",
+      "expected": {
+        "age": 34,
+        "basic_salary": 2200000
+      },
+      "passed": true,
+      "ready": true,
+      "fields": {
+        "age": 34,
+        "basic_salary": 2200000,
+        "hra_received": 0,
+        "other_salary": 0,
+        "rent_paid": 0,
+        "metro": false,
+        "fy": "2024-25",
+        "inv_80c": 0,
+        "nps_80ccd_1b": 0,
+        "health_ins_self": 0,
+        "health_ins_parents": 0,
+        "home_loan_interest": 0,
+        "parents_senior": false
+      },
+      "questions": []
+    },
+    {
+      "case": 2,
+      "text": "Age 42. Salary 1 lakh per month.",
+      "expected": {
+        "age": 42,
+        "basic_salary": 1200000
+      },
+      "passed": true,
+      "ready": true,
+      "fields": {
+        "age": 42,
+        "basic_salary": 1200000,
+        "hra_received": 0,
+        "other_salary": 0,
+        "rent_paid": 0,
+        "metro": false,
+        "fy": "2024-25",
+        "inv_80c": 0,
+        "nps_80ccd_1b": 0,
+        "health_ins_self": 0,
+        "health_ins_parents": 0,
+        "home_loan_interest": 0,
+        "parents_senior": false
+      },
+      "questions": []
+    },
+    {
+      "case": 3,
+      "text": "I am 29. Salary 14 LPA. Full 80C.",
+      "expected": {
+        "age": 29,
+        "basic_salary": 1400000,
+        "inv_80c": 150000
+      },
+      "passed": true,
+      "ready": true,
+      "fields": {
+        "age": 29,
+        "basic_salary": 1400000,
+        "hra_received": 0,
+        "other_salary": 0,
+        "rent_paid": 0,
+        "metro": false,
+        "fy": "2024-25",
+        "inv_80c": 150000,
+        "nps_80ccd_1b": 0,
+        "health_ins_self": 0,
+        "health_ins_parents": 0,
+        "home_loan_interest": 0,
+        "parents_senior": false
+      },
+      "questions": []
+    },
+    {
+      "case": 4,
+      "text": "Age 45. Salary 25 lakh. NPS 50000.",
+      "expected": {
+        "age": 45,
+        "basic_salary": 2500000,
+        "nps_80ccd_1b": 50000
+      },
+      "passed": true,
+      "ready": true,
+      "fields": {
+        "age": 45,
+        "basic_salary": 2500000,
+        "hra_received": 0,
+        "other_salary": 0,
+        "rent_paid": 0,
+        "metro": false,
+        "fy": "2024-25",
+        "inv_80c": 0,
+        "nps_80ccd_1b": 50000,
+        "health_ins_self": 0,
+        "health_ins_parents": 0,
+        "home_loan_interest": 0,
+        "parents_senior": false
+      },
+      "questions": []
+    },
+    {
+      "case": 5,
+      "text": "I am 32. Salary 18 lakh. FY 2025-26.",
+      "expected": {
+        "age": 32,
+        "basic_salary": 1800000,
+        "fy": "2025-26"
+      },
+      "passed": true,
+      "ready": true,
+      "fields": {
+        "age": 32,
+        "basic_salary": 1800000,
+        "hra_received": 0,
+        "other_salary": 0,
+        "rent_paid": 0,
+        "metro": false,
+        "fy": "2025-26",
+        "inv_80c": 0,
+        "nps_80ccd_1b": 0,
+        "health_ins_self": 0,
+        "health_ins_parents": 0,
+        "home_loan_interest": 0,
+        "parents_senior": false
+      },
+      "questions": []
+    },
+    {
+      "case": 6,
+      "text": "Age 65. Salary 10 lakh. My own policy is 40000.",
+      "expected": {
+        "age": 65,
+        "basic_salary": 1000000,
+        "health_ins_self": 40000
+      },
+      "passed": true,
+      "ready": true,
+      "fields": {
+        "age": 65,
+        "basic_salary": 1000000,
+        "hra_received": 0,
+        "other_salary": 0,
+        "rent_paid": 0,
+        "metro": false,
+        "fy": "2024-25",
+        "inv_80c": 0,
+        "nps_80ccd_1b": 0,
+        "health_ins_self": 40000,
+        "health_ins_parents": 0,
+        "home_loan_interest": 0,
+        "parents_senior": false
+      },
+      "questions": []
+    },
+    {
+      "case": 7,
+      "text": "Salary 15 lakh per annum.",
+      "expected": null,
+      "passed": true,
+      "ready": false,
+      "fields": null,
+      "questions": [
+        "How old are you? (Age decides your old-regime slab and 80D limit.)"
+      ]
+    },
+    {
+      "case": 8,
+      "text": "I am 35. Salary around 20 lakh.",
+      "expected": null,
+      "passed": true,
+      "ready": false,
+      "fields": null,
+      "questions": [
+        "I found conflicting information (approximate or range values given - need exact figures). Which is correct?"
+      ]
+    },
+    {
+      "case": 9,
+      "text": "Age 28. Salary 18 lakh. Rent 25000 monthly.",
+      "expected": null,
+      "passed": true,
+      "ready": false,
+      "fields": null,
+      "questions": [
+        "You pay rent - how much HRA is in your salary slip (per month or per year)? Say 0 if none."
+      ]
+    },
+    {
+      "case": 10,
+      "text": "Age 40. Salary 15 lakh. FY 2030-31.",
+      "expected": null,
+      "passed": true,
+      "ready": false,
+      "fields": null,
+      "questions": [
+        "Please correct your input: Unsupported financial year: 2030-31"
+      ]
+    },
+    {
+      "case": 11,
+      "text": "Age 31. Salary 12 lakh. Salary 16 lakh.",
+      "expected": null,
+      "passed": true,
+      "ready": false,
+      "fields": null,
+      "questions": [
+        "I found conflicting information (total_salary: multiple values [1200000, 1600000]). Which is correct?",
+        "What is your total annual salary (CTC/gross, before tax)?"
+      ]
+    },
+    {
+      "case": 12,
+      "text": "Age 36. CTC 20 lakh including employer PF.",
+      "expected": null,
+      "passed": false,
+      "ready": true,
+      "fields": {
+        "age": 36,
+        "basic_salary": 2000000,
+        "hra_received": 0,
+        "other_salary": 0,
+        "rent_paid": 0,
+        "metro": false,
+        "fy": "2024-25",
+        "inv_80c": 0,
+        "nps_80ccd_1b": 0,
+        "health_ins_self": 0,
+        "health_ins_parents": 0,
+        "home_loan_interest": 0,
+        "parents_senior": false
+      },
+      "questions": []
+    }
+  ]
+}

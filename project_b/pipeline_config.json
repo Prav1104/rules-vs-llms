@@ -1,0 +1,18 @@
+{
+  "_comment": "Detector choice per problem. Modes: rules | stats | union | stats_then_llm (LLM confirms stats flags) | rules_or_llm_confirmed_stats (rule hits kept; stats-only hits confirmed by LLM). Update after running evaluate.py - every choice must be justified in DECISION_MATRIX.md.",
+  "max_llm_rows_per_batch": 50,
+  "problems": {
+    "a_column_renamed_dropped": "union",
+    "b_type_change": "rules",
+    "c_date_format_switch": "rules",
+    "d_latlon_swap": "rules",
+    "e_exact_duplicates": "rules",
+    "f_near_duplicates": "stats",
+    "g_null_spike_agency": "stats",
+    "h_closed_before_created": "rules",
+    "i_zip_borough_mismatch": "rules",
+    "j_complaint_descriptor_mismatch": "rules",
+    "k_resolution_status_contradiction": "stats",
+    "l_pii_in_text": "stats"
+  }
+}

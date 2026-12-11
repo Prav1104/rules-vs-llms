@@ -1,0 +1,234 @@
+{
+  "fy": "2024-25",
+  "ay": "2025-26",
+  "sources": [
+    "Income-tax Act 1961 (as amended by Finance (No.2) Act 2024)",
+    "Finance (No.2) Act 2024, First Schedule"
+  ],
+  "cess": {
+    "rate": 0.04,
+    "clause": "Finance (No.2) Act 2024 s.2(11) - Health & Education Cess"
+  },
+  "rounding": {
+    "income_to_nearest": 10,
+    "tax_to_nearest": 10,
+    "clause_income": "ITA s.288A",
+    "clause_tax": "ITA s.288B"
+  },
+  "regimes": {
+    "old": {
+      "standard_deduction": {
+        "amount": 50000,
+        "clause": "ITA s.16(ia)"
+      },
+      "slabs": {
+        "below_60": [
+          {
+            "upto": 250000,
+            "rate": 0.0
+          },
+          {
+            "upto": 500000,
+            "rate": 0.05
+          },
+          {
+            "upto": 1000000,
+            "rate": 0.2
+          },
+          {
+            "upto": null,
+            "rate": 0.3
+          }
+        ],
+        "60_to_79": [
+          {
+            "upto": 300000,
+            "rate": 0.0
+          },
+          {
+            "upto": 500000,
+            "rate": 0.05
+          },
+          {
+            "upto": 1000000,
+            "rate": 0.2
+          },
+          {
+            "upto": null,
+            "rate": 0.3
+          }
+        ],
+        "80_plus": [
+          {
+            "upto": 500000,
+            "rate": 0.0
+          },
+          {
+            "upto": 1000000,
+            "rate": 0.2
+          },
+          {
+            "upto": null,
+            "rate": 0.3
+          }
+        ]
+      },
+      "slab_clause": "Finance (No.2) Act 2024, First Schedule Part III Para A",
+      "rebate_87a": {
+        "income_limit": 500000,
+        "max_rebate": 12500,
+        "marginal_relief": false,
+        "clause": "ITA s.87A (first proviso)"
+      },
+      "surcharge": {
+        "bands": [
+          {
+            "above": 5000000,
+            "rate": 0.1
+          },
+          {
+            "above": 10000000,
+            "rate": 0.15
+          },
+          {
+            "above": 20000000,
+            "rate": 0.25
+          },
+          {
+            "above": 50000000,
+            "rate": 0.37
+          }
+        ],
+        "marginal_relief": true,
+        "clause": "Finance (No.2) Act 2024, First Schedule Part III Para A (surcharge + marginal relief proviso)"
+      },
+      "deductions": {
+        "hra": {
+          "allowed": true,
+          "metro_pct": 0.5,
+          "non_metro_pct": 0.4,
+          "rent_excess_pct": 0.1,
+          "metro_cities": [
+            "delhi",
+            "mumbai",
+            "kolkata",
+            "chennai"
+          ],
+          "clause": "ITA s.10(13A) r/w Rule 2A"
+        },
+        "80c": {
+          "allowed": true,
+          "cap": 150000,
+          "clause": "ITA s.80C / s.80CCE"
+        },
+        "80ccd_1b": {
+          "allowed": true,
+          "cap": 50000,
+          "clause": "ITA s.80CCD(1B)"
+        },
+        "80d_self": {
+          "allowed": true,
+          "cap": 25000,
+          "cap_senior": 50000,
+          "clause": "ITA s.80D(2)(a), s.80D(4)"
+        },
+        "80d_parents": {
+          "allowed": true,
+          "cap": 25000,
+          "cap_senior": 50000,
+          "clause": "ITA s.80D(2)(b), s.80D(4)"
+        },
+        "24b": {
+          "allowed": true,
+          "cap": 200000,
+          "clause": "ITA s.24(b) second proviso (self-occupied)"
+        }
+      }
+    },
+    "new": {
+      "standard_deduction": {
+        "amount": 75000,
+        "clause": "ITA s.16(ia) r/w s.115BAC(2) (amended by Finance (No.2) Act 2024)"
+      },
+      "slabs": {
+        "all": [
+          {
+            "upto": 300000,
+            "rate": 0.0
+          },
+          {
+            "upto": 700000,
+            "rate": 0.05
+          },
+          {
+            "upto": 1000000,
+            "rate": 0.1
+          },
+          {
+            "upto": 1200000,
+            "rate": 0.15
+          },
+          {
+            "upto": 1500000,
+            "rate": 0.2
+          },
+          {
+            "upto": null,
+            "rate": 0.3
+          }
+        ]
+      },
+      "slab_clause": "ITA s.115BAC(1A) (as amended by Finance (No.2) Act 2024)",
+      "rebate_87a": {
+        "income_limit": 700000,
+        "max_rebate": 25000,
+        "marginal_relief": true,
+        "clause": "ITA s.87A (second proviso, s.115BAC(1A) taxpayers)"
+      },
+      "surcharge": {
+        "bands": [
+          {
+            "above": 5000000,
+            "rate": 0.1
+          },
+          {
+            "above": 10000000,
+            "rate": 0.15
+          },
+          {
+            "above": 20000000,
+            "rate": 0.25
+          }
+        ],
+        "marginal_relief": true,
+        "clause": "Finance (No.2) Act 2024, First Schedule Part III Para A (surcharge capped at 25% for s.115BAC)"
+      },
+      "deductions": {
+        "hra": {
+          "allowed": false,
+          "clause": "ITA s.115BAC(2)(ii)"
+        },
+        "80c": {
+          "allowed": false,
+          "clause": "ITA s.115BAC(2)(ii)"
+        },
+        "80ccd_1b": {
+          "allowed": false,
+          "clause": "ITA s.115BAC(2)(ii)"
+        },
+        "80d_self": {
+          "allowed": false,
+          "clause": "ITA s.115BAC(2)(ii)"
+        },
+        "80d_parents": {
+          "allowed": false,
+          "clause": "ITA s.115BAC(2)(ii)"
+        },
+        "24b": {
+          "allowed": false,
+          "clause": "ITA s.115BAC(2)(i)"
+        }
+      }
+    }
+  }
+}
