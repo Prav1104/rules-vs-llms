@@ -2,7 +2,7 @@
 
 | Quantity | Value |
 |---|---|
-| Measured single-core throughput (rules + stats) | 10,811 rows/s |
+| Measured single-core throughput (rules + stats) | 10,790 rows/s |
 | Average load | 579 rows/s -> 0.1 cores |
 | Peak load (x3) | 1 cores |
 | Compute cost / day (@ $0.05/vCPU-h) | $0.06 |

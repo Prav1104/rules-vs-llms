@@ -11,8 +11,8 @@
    "exact_both_pct": 39.33649289099526,
    "silent_wrong": 128,
    "deterministic_inputs": "5/5 identical over 10 runs",
-   "latency_mean_ms": 0.02348892899976063,
-   "latency_p95_ms": 0.026374997105449438,
+   "latency_mean_ms": 0.02099153537731353,
+   "latency_p95_ms": 0.02691699774004519,
    "cost_per_1000_usd": 0.0,
    "traceable_pct": 100.0,
    "failures": [

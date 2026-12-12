@@ -1,0 +1,10 @@
+{
+ "rows_processed": 130400,
+ "seconds": 282.7768628730264,
+ "rows_per_sec": 461.1409811790462,
+ "llm_calls": 50,
+ "llm_cost_usd": 0.021943,
+ "llm_used": true,
+ "llm_cost_per_million_rows_usd": 0.16827453987730062,
+ "llm_seconds": 100.278573513031
+}

@@ -308,6 +308,47 @@ LLM-enabled execution time depends on model latency, API rate limits, and cache 
 
 Evaluation commands may regenerate existing result files. Recorded benchmark artifacts should be preserved separately when comparing experimental runs.
 
+## Reproducibility and Benchmark Preservation
+
+Both projects were successfully executed end-to-end in offline mode from a fresh GitHub clone on an Apple Silicon Mac using Python 3.13.
+
+### Execution
+
+```
+pip install -r requirements.txt
+python run_all.py
+```
+
+For live Gemini-dependent evaluations:
+
+```
+python run_all.py --llm
+```
+
+The runner automatically configures SSL certificates, validates the NYC 311 dataset and preserves existing benchmark artifacts.
+
+### Results directories
+
+- `benchmarks/historical/project_a/` — Original Project A benchmark results, including LLM evaluations.
+- `benchmarks/historical/project_b/` — Original Project B benchmark results, including LLM evaluations.
+- `project_a/results/` — Fresh Project A evaluation results.
+- `project_b/results/` — Fresh Project B evaluation results.
+
+### Verification status
+
+- 836 successful deterministic tax calculation test executions across both financial years.
+- 30/30 recorded official calculator comparisons matched.
+- 300,000 real NYC 311 records downloaded and validated.
+- All 12 corruption types evaluated using rule-based and statistical detectors.
+- Optimized hybrid pipeline achieved 100% batch-level detection across the tested corruption types.
+- Latest measured hybrid throughput: approximately 10,790 rows per second.
+
+### Reproducibility limitations
+
+The complete offline workflow has been successfully rerun. Historical LLM benchmark results are preserved, but live LLM experiments have not been rerun during the final fresh-clone verification. The current runner does not reproduce every historical experiment.
+
+LLM outputs, execution latency and throughput may vary across runs, model versions, API availability and hardware configurations. Infrastructure cost estimates are projections rather than measured production costs.
+
 ## 9. Project A: Tax Computation System
 
 ### Supported Financial Years
@@ -391,6 +432,15 @@ The script compares saved reference values against expected tax amounts. It does
 Official calculator:
 
 https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calculator
+
+Thirty test cases were manually verified against
+the official Income Tax Department calculator.
+
+All 30 recorded comparisons matched exactly,
+with zero mismatches.
+
+The verification script reproduces the comparison
+against the saved official calculator values.
 
 ## 10. Project A: Experimental Results
 

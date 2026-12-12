@@ -212,6 +212,48 @@ production infrastructure expenses.
 Single-core performance has not been independently
 verified. A production load test is required.
 
+### Processing Latency and Capacity Projection
+
+At 50 million rows per day:
+
+| Metric | Estimate |
+|---|---:|
+| Average incoming throughput | 579 rows/s |
+| Assumed peak throughput | 1,736 rows/s |
+| Optimized measured throughput | 10,811 rows/s |
+| Processing time per 2,000-row batch | 0.185 seconds |
+| Processing time per million rows | 92.5 seconds |
+| Total daily processing workload | 77.1 minutes |
+| Average daily rows per customer | 416,667 |
+
+These estimates assume sustained benchmark throughput
+and exclude queueing, network latency, storage,
+customer-specific initialization and orchestration.
+
+The projected capacity exceeds the assumed peak
+arrival rate by approximately 6.2 times.
+
+These are modeled estimates, not measured production
+service-level guarantees.
+
+### Alert Management
+
+The optimized pipeline prioritizes recall.
+
+To reduce operational alert fatigue, production
+alerts should be grouped by customer, corruption
+category and affected batch.
+
+High-confidence deterministic violations can be
+reported immediately. Lower-confidence semantic
+alerts should enter a separate review queue.
+
+Optional asynchronous LLM review must not discard
+unreviewed candidates when its budget is exhausted.
+
+This alert-management design is proposed production
+work and has not been independently benchmarked.
+
 ## 8. Recommended Architecture
 
 Incoming data

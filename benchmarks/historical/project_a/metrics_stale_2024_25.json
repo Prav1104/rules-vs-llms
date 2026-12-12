@@ -1,0 +1,630 @@
+{
+ "impls": [
+  {
+   "impl": "a",
+   "fy_cases": "2025-26",
+   "rules_fy": "2024-25",
+   "n": 211,
+   "errors": 0,
+   "exact_old_pct": 100.0,
+   "exact_new_pct": 39.33649289099526,
+   "exact_both_pct": 39.33649289099526,
+   "silent_wrong": 128,
+   "deterministic_inputs": "5/5 identical over 10 runs",
+   "latency_mean_ms": 0.02348892899976063,
+   "latency_p95_ms": 0.026374997105449438,
+   "cost_per_1000_usd": 0.0,
+   "traceable_pct": 100.0,
+   "failures": [
+    {
+     "id": "2025-26-004",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 80600.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 80600.0,
+      "new": 31200.0
+     }
+    },
+    {
+     "id": "2025-26-005",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 80600.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 80600.0,
+      "new": 31200.0
+     }
+    },
+    {
+     "id": "2025-26-006",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 80600.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 80600.0,
+      "new": 31200.0
+     }
+    },
+    {
+     "id": "2025-26-007",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 80810.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 80810.0,
+      "new": 31300.0
+     }
+    },
+    {
+     "id": "2025-26-008",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 187200.0,
+      "new": 83200.0
+     }
+    },
+    {
+     "id": "2025-26-009",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 187200.0,
+      "new": 83200.0
+     }
+    },
+    {
+     "id": "2025-26-010",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 10.0
+     },
+     "got": {
+      "old": 187200.0,
+      "new": 83200.0
+     }
+    },
+    {
+     "id": "2025-26-011",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187510.0,
+      "new": 1040.0
+     },
+     "got": {
+      "old": 187510.0,
+      "new": 83410.0
+     }
+    },
+    {
+     "id": "2025-26-012",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 312000.0,
+      "new": 124800.0
+     },
+     "got": {
+      "old": 312000.0,
+      "new": 176800.0
+     }
+    },
+    {
+     "id": "2025-26-013",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 312000.0,
+      "new": 124800.0
+     },
+     "got": {
+      "old": 312000.0,
+      "new": 176800.0
+     }
+    },
+    {
+     "id": "2025-26-014",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 312000.0,
+      "new": 124800.0
+     },
+     "got": {
+      "old": 312000.0,
+      "new": 176800.0
+     }
+    },
+    {
+     "id": "2025-26-015",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 312310.0,
+      "new": 125010.0
+     },
+     "got": {
+      "old": 312310.0,
+      "new": 177110.0
+     }
+    },
+    {
+     "id": "2025-26-016",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 436800.0,
+      "new": 208000.0
+     },
+     "got": {
+      "old": 436800.0,
+      "new": 301600.0
+     }
+    },
+    {
+     "id": "2025-26-017",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 436800.0,
+      "new": 208000.0
+     },
+     "got": {
+      "old": 436800.0,
+      "new": 301600.0
+     }
+    },
+    {
+     "id": "2025-26-018",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 436800.0,
+      "new": 208000.0
+     },
+     "got": {
+      "old": 436800.0,
+      "new": 301600.0
+     }
+    },
+    {
+     "id": "2025-26-019",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 437110.0,
+      "new": 208260.0
+     },
+     "got": {
+      "old": 437110.0,
+      "new": 301910.0
+     }
+    },
+    {
+     "id": "2025-26-020",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 561600.0,
+      "new": 312000.0
+     },
+     "got": {
+      "old": 561600.0,
+      "new": 426400.0
+     }
+    },
+    {
+     "id": "2025-26-021",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 561600.0,
+      "new": 312000.0
+     },
+     "got": {
+      "old": 561600.0,
+      "new": 426400.0
+     }
+    },
+    {
+     "id": "2025-26-022",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 561600.0,
+      "new": 312000.0
+     },
+     "got": {
+      "old": 561600.0,
+      "new": 426400.0
+     }
+    },
+    {
+     "id": "2025-26-023",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 561910.0,
+      "new": 312310.0
+     },
+     "got": {
+      "old": 561910.0,
+      "new": 426710.0
+     }
+    },
+    {
+     "id": "2025-26-024",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 193440.0,
+      "new": 20790.0
+     },
+     "got": {
+      "old": 193440.0,
+      "new": 87360.0
+     }
+    },
+    {
+     "id": "2025-26-025",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 193440.0,
+      "new": 20800.0
+     },
+     "got": {
+      "old": 193440.0,
+      "new": 87360.0
+     }
+    },
+    {
+     "id": "2025-26-026",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 193440.0,
+      "new": 20810.0
+     },
+     "got": {
+      "old": 193440.0,
+      "new": 87360.0
+     }
+    },
+    {
+     "id": "2025-26-027",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 193750.0,
+      "new": 21840.0
+     },
+     "got": {
+      "old": 193750.0,
+      "new": 87570.0
+     }
+    },
+    {
+     "id": "2025-26-028",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 199680.0,
+      "new": 41590.0
+     },
+     "got": {
+      "old": 199680.0,
+      "new": 91520.0
+     }
+    },
+    {
+     "id": "2025-26-029",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 199680.0,
+      "new": 41600.0
+     },
+     "got": {
+      "old": 199680.0,
+      "new": 91520.0
+     }
+    },
+    {
+     "id": "2025-26-030",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 199680.0,
+      "new": 41610.0
+     },
+     "got": {
+      "old": 199680.0,
+      "new": 91520.0
+     }
+    },
+    {
+     "id": "2025-26-031",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 199990.0,
+      "new": 42640.0
+     },
+     "got": {
+      "old": 199990.0,
+      "new": 91730.0
+     }
+    },
+    {
+     "id": "2025-26-059",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 117000.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 117000.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-060",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 117000.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 117000.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-061",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 117000.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 117000.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-062",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 114400.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 114400.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-063",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 114400.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 114400.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-064",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 114400.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 114400.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-065",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 104000.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 104000.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-066",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 104000.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 104000.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-067",
+     "tag": "old-slab edge by age",
+     "expected": {
+      "old": 104000.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 104000.0,
+      "new": 49400.0
+     }
+    },
+    {
+     "id": "2025-26-068",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 1365000.0,
+      "new": 1115400.0
+     },
+     "got": {
+      "old": 1365000.0,
+      "new": 1229800.0
+     }
+    },
+    {
+     "id": "2025-26-069",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 1365000.0,
+      "new": 1115400.0
+     },
+     "got": {
+      "old": 1365000.0,
+      "new": 1229800.0
+     }
+    },
+    {
+     "id": "2025-26-070",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 1365010.0,
+      "new": 1115400.0
+     },
+     "got": {
+      "old": 1365010.0,
+      "new": 1229800.0
+     }
+    },
+    {
+     "id": "2025-26-071",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 1370200.0,
+      "new": 1116960.0
+     },
+     "got": {
+      "old": 1370200.0,
+      "new": 1231360.0
+     }
+    },
+    {
+     "id": "2025-26-072",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 1417000.0,
+      "new": 1149200.0
+     },
+     "got": {
+      "old": 1417000.0,
+      "new": 1263600.0
+     }
+    },
+    {
+     "id": "2025-26-073",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 1570140.0,
+      "new": 1295580.0
+     },
+     "got": {
+      "old": 1570140.0,
+      "new": 1419600.0
+     }
+    },
+    {
+     "id": "2025-26-074",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 3217500.0,
+      "new": 2942940.0
+     },
+     "got": {
+      "old": 3217500.0,
+      "new": 3068780.0
+     }
+    },
+    {
+     "id": "2025-26-075",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 3217500.0,
+      "new": 2942940.0
+     },
+     "got": {
+      "old": 3217500.0,
+      "new": 3068780.0
+     }
+    },
+    {
+     "id": "2025-26-076",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 3217510.0,
+      "new": 2942940.0
+     },
+     "got": {
+      "old": 3217510.0,
+      "new": 3068780.0
+     }
+    },
+    {
+     "id": "2025-26-077",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 3222700.0,
+      "new": 2944660.0
+     },
+     "got": {
+      "old": 3222700.0,
+      "new": 3070500.0
+     }
+    },
+    {
+     "id": "2025-26-078",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 3269500.0,
+      "new": 2977520.0
+     },
+     "got": {
+      "old": 3269500.0,
+      "new": 3103360.0
+     }
+    },
+    {
+     "id": "2025-26-079",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 3425500.0,
+      "new": 3133520.0
+     },
+     "got": {
+      "old": 3425500.0,
+      "new": 3259360.0
+     }
+    },
+    {
+     "id": "2025-26-080",
+     "tag": "surcharge/marginal relief edge",
+     "expected": {
+      "old": 6951750.0,
+      "new": 6664710.0
+     },
+     "got": {
+      "old": 6951750.0,
+      "new": 6796270.0
+     }
+    }
+   ]
+  }
+ ],
+ "parsers": [],
+ "llm_usage": {
+  "calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "avg_latency_s": 0.0
+ }
+}

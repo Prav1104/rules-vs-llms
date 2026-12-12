@@ -1,0 +1,521 @@
+{
+ "impls": [
+  {
+   "impl": "a",
+   "fy_cases": "2024-25",
+   "rules_fy": "2024-25",
+   "n": 207,
+   "errors": 0,
+   "exact_old_pct": 100.0,
+   "exact_new_pct": 100.0,
+   "exact_both_pct": 100.0,
+   "silent_wrong": 0,
+   "deterministic_inputs": "5/5 identical over 10 runs",
+   "latency_mean_ms": 0.02048069589820821,
+   "latency_p95_ms": 0.027166999643668532,
+   "cost_per_1000_usd": 0.0,
+   "traceable_pct": 100.0,
+   "failures": []
+  },
+  {
+   "impl": "b",
+   "fy_cases": "2024-25",
+   "rules_fy": "2024-25",
+   "n": 30,
+   "errors": 1,
+   "exact_old_pct": 40.0,
+   "exact_new_pct": 33.333333333333336,
+   "exact_both_pct": 20.0,
+   "silent_wrong": 23,
+   "deterministic_inputs": "4/5 identical over 10 runs",
+   "latency_mean_ms": 4066.1927913797317,
+   "latency_p95_ms": 6100.6739139556885,
+   "cost_per_1000_usd": 3.263801265822785,
+   "traceable_pct": 100.0,
+   "failures": [
+    {
+     "id": "2024-25-004",
+     "error": "ReadError('[Errno 65] No route to host')"
+    },
+    {
+     "id": "2024-25-005",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 59800.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 61100.0,
+      "new": 0.0
+     }
+    },
+    {
+     "id": "2024-25-006",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 59800.0,
+      "new": 10.0
+     },
+     "got": {
+      "old": 59800.0,
+      "new": 26000.0
+     }
+    },
+    {
+     "id": "2024-25-007",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 60010.0,
+      "new": 1040.0
+     },
+     "got": {
+      "old": 60110.0,
+      "new": 25060.0
+     }
+    },
+    {
+     "id": "2024-25-008",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 124800.0,
+      "new": 52000.0
+     },
+     "got": {
+      "old": 122200.0,
+      "new": 54600.0
+     }
+    },
+    {
+     "id": "2024-25-009",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 124800.0,
+      "new": 52000.0
+     },
+     "got": {
+      "old": 122200.0,
+      "new": 52000.0
+     }
+    },
+    {
+     "id": "2024-25-010",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 124800.0,
+      "new": 52000.0
+     },
+     "got": {
+      "old": 122200.0,
+      "new": 52000.0
+     }
+    },
+    {
+     "id": "2024-25-011",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 125110.0,
+      "new": 52160.0
+     },
+     "got": {
+      "old": 122510.0,
+      "new": 52100.0
+     }
+    },
+    {
+     "id": "2024-25-012",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 83200.0
+     },
+     "got": {
+      "old": 189800.0,
+      "new": 78000.0
+     }
+    },
+    {
+     "id": "2024-25-013",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 83200.0
+     },
+     "got": {
+      "old": 195000.0,
+      "new": 93600.0
+     }
+    },
+    {
+     "id": "2024-25-014",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 83200.0
+     },
+     "got": {
+      "old": 192400.0,
+      "new": 98800.0
+     }
+    },
+    {
+     "id": "2024-25-015",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187510.0,
+      "new": 83410.0
+     },
+     "got": {
+      "old": 192750.0,
+      "new": 93910.0
+     }
+    },
+    {
+     "id": "2024-25-016",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 280800.0,
+      "new": 145600.0
+     },
+     "got": {
+      "old": 278850.0,
+      "new": 150800.0
+     }
+    },
+    {
+     "id": "2024-25-017",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 280800.0,
+      "new": 145600.0
+     },
+     "got": {
+      "old": 288600.0,
+      "new": 156000.0
+     }
+    },
+    {
+     "id": "2024-25-018",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 280800.0,
+      "new": 145600.0
+     },
+     "got": {
+      "old": 267800.0,
+      "new": 156000.0
+     }
+    },
+    {
+     "id": "2024-25-019",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 281110.0,
+      "new": 145910.0
+     },
+     "got": {
+      "old": 278200.0,
+      "new": 145600.0
+     }
+    },
+    {
+     "id": "2024-25-020",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 63960.0,
+      "new": 20790.0
+     },
+     "got": {
+      "old": 63440.0,
+      "new": 0.0
+     }
+    },
+    {
+     "id": "2024-25-021",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 63960.0,
+      "new": 20800.0
+     },
+     "got": {
+      "old": 66040.0,
+      "new": 20800.0
+     }
+    },
+    {
+     "id": "2024-25-022",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 63960.0,
+      "new": 20810.0
+     },
+     "got": {
+      "old": 63960.0,
+      "new": 26000.0
+     }
+    },
+    {
+     "id": "2024-25-023",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 64170.0,
+      "new": 21840.0
+     },
+     "got": {
+      "old": 64170.0,
+      "new": 28180.0
+     }
+    },
+    {
+     "id": "2024-25-024",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 68120.0,
+      "new": 24960.0
+     },
+     "got": {
+      "old": 68120.0,
+      "new": 54080.0
+     }
+    },
+    {
+     "id": "2024-25-025",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 68120.0,
+      "new": 24960.0
+     },
+     "got": {
+      "old": 68120.0,
+      "new": 40560.0
+     }
+    },
+    {
+     "id": "2024-25-026",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 68120.0,
+      "new": 24960.0
+     },
+     "got": {
+      "old": 68120.0,
+      "new": 34320.0
+     }
+    },
+    {
+     "id": "2024-25-027",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 68330.0,
+      "new": 25060.0
+     },
+     "got": {
+      "old": 68430.0,
+      "new": 31460.0
+     }
+    }
+   ]
+  },
+  {
+   "impl": "c",
+   "fy_cases": "2024-25",
+   "rules_fy": "2024-25",
+   "n": 207,
+   "errors": 0,
+   "exact_old_pct": 100.0,
+   "exact_new_pct": 100.0,
+   "exact_both_pct": 100.0,
+   "silent_wrong": 0,
+   "deterministic_inputs": "5/5 identical over 10 runs",
+   "latency_mean_ms": 0.08589691318828017,
+   "latency_p95_ms": 0.11891601025126874,
+   "cost_per_1000_usd": 0.0,
+   "traceable_pct": 100.0,
+   "failures": []
+  }
+ ],
+ "parsers": [
+  {
+   "mode": "rules",
+   "n": 50,
+   "correct_pct": 98.0,
+   "asked_when_needed": "16/16",
+   "guessed_instead_of_asking": 0,
+   "latency_mean_ms": 0.3224100382067263,
+   "failures": [
+    {
+     "text": "I am 50. Salary 60 lakh per annum. Max 80C. My parents are senior citizens and their health insurance is 55000. My own policy is 25000.",
+     "expected": {
+      "ready": true,
+      "fields": {
+       "age": 50,
+       "basic_salary": 6000000,
+       "health_ins_parents": 55000,
+       "parents_senior": true,
+       "health_ins_self": 25000
+      }
+     },
+     "ready": true,
+     "questions": [],
+     "fields": {
+      "age": 50,
+      "basic_salary": 6000000,
+      "hra_received": 0,
+      "other_salary": 0,
+      "rent_paid": 0,
+      "metro": false,
+      "fy": "2024-25",
+      "inv_80c": 0,
+      "nps_80ccd_1b": 0,
+      "health_ins_self": 55000,
+      "health_ins_parents": 0,
+      "home_loan_interest": 0,
+      "parents_senior": true
+     }
+    }
+   ]
+  },
+  {
+   "mode": "llm",
+   "n": 50,
+   "correct_pct": 94.0,
+   "asked_when_needed": "15/16",
+   "guessed_instead_of_asking": 1,
+   "latency_mean_ms": 8611.509615018731,
+   "failures": [
+    {
+     "text": "I'm 81 years old and get a salary of 9 lakh as a consultant employee.",
+     "expected": {
+      "ready": true,
+      "fields": {
+       "age": 81,
+       "basic_salary": 900000
+      }
+     },
+     "ready": false,
+     "questions": [
+      "I found conflicting information (Person claims to be 81 years old while also stating they receive a salary as a consultant employee (contradictory concepts of traditional retirement age/senior citizen status and active salaried employment, though technically possible).). Which is correct?"
+     ],
+     "fields": null
+    },
+    {
+     "text": "I'm a senior citizen with a salary of 10 lakh.",
+     "expected": {
+      "ready": false,
+      "ask_about": [
+       "age"
+      ]
+     },
+     "ready": true,
+     "questions": [],
+     "fields": {
+      "age": 60,
+      "basic_salary": 1000000,
+      "hra_received": 0,
+      "other_salary": 0,
+      "rent_paid": 0,
+      "metro": false,
+      "fy": "2024-25",
+      "inv_80c": 0,
+      "nps_80ccd_1b": 0,
+      "health_ins_self": 0,
+      "health_ins_parents": 0,
+      "home_loan_interest": 0,
+      "parents_senior": false
+     }
+    },
+    {
+     "text": "I'm 26, 9 LPA, Kolkata, basic 36k per month, HRA 15k per month, rent 12k per month",
+     "expected": {
+      "ready": true,
+      "fields": {
+       "age": 26,
+       "basic_salary": 432000,
+       "hra_received": 180000,
+       "rent_paid": 144000,
+       "metro": true,
+       "other_salary": 288000
+      }
+     },
+     "ready": false,
+     "questions": [
+      "I found conflicting information (Total salary (9 LPA = 9,00,000) does not equal the sum of basic salary (4,32,000) and HRA received (1,80,000) which totals 6,12,000 (excluding potential other components).). Which is correct?"
+     ],
+     "fields": null
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "n": 50,
+   "correct_pct": 96.0,
+   "asked_when_needed": "15/16",
+   "guessed_instead_of_asking": 1,
+   "latency_mean_ms": 0.3494108800077811,
+   "failures": [
+    {
+     "text": "I am 50. Salary 60 lakh per annum. Max 80C. My parents are senior citizens and their health insurance is 55000. My own policy is 25000.",
+     "expected": {
+      "ready": true,
+      "fields": {
+       "age": 50,
+       "basic_salary": 6000000,
+       "health_ins_parents": 55000,
+       "parents_senior": true,
+       "health_ins_self": 25000
+      }
+     },
+     "ready": true,
+     "questions": [],
+     "fields": {
+      "age": 50,
+      "basic_salary": 6000000,
+      "hra_received": 0,
+      "other_salary": 0,
+      "rent_paid": 0,
+      "metro": false,
+      "fy": "2024-25",
+      "inv_80c": 0,
+      "nps_80ccd_1b": 0,
+      "health_ins_self": 55000,
+      "health_ins_parents": 0,
+      "home_loan_interest": 0,
+      "parents_senior": true
+     }
+    },
+    {
+     "text": "I'm a senior citizen with a salary of 10 lakh.",
+     "expected": {
+      "ready": false,
+      "ask_about": [
+       "age"
+      ]
+     },
+     "ready": true,
+     "questions": [],
+     "fields": {
+      "age": 60,
+      "basic_salary": 1000000,
+      "hra_received": 0,
+      "other_salary": 0,
+      "rent_paid": 0,
+      "metro": false,
+      "fy": "2024-25",
+      "inv_80c": 0,
+      "nps_80ccd_1b": 0,
+      "health_ins_self": 0,
+      "health_ins_parents": 0,
+      "home_loan_interest": 0,
+      "parents_senior": false
+     }
+    }
+   ]
+  }
+ ],
+ "llm_usage": {
+  "calls": 145,
+  "tokens_in": 154582,
+  "tokens_out": 97605,
+  "cost_usd": 0.2903871,
+  "avg_latency_s": 3.995357927782782
+ }
+}

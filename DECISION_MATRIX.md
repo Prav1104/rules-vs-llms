@@ -1,141 +1,118 @@
 # Decision Matrix — Rules vs LLMs
 
-## 1. Technology Selection
+## 1. Project A — Income Tax Calculation
 
-| Criterion | Rules | Statistics | LLM |
-|---|---|---|---|
-| Determinism | High | High with fixed configuration | Limited |
-| Execution speed | Very high | High | Low |
-| Runtime API cost | None | None | Variable |
-| Explainability | High | Moderate to high | Variable |
-| Explicit constraints | Excellent | Moderate | Unreliable |
-| Pattern detection | Limited | Strong | Context-dependent |
-| Language understanding | Limited | Limited | Strong |
-| Maintenance | Manual updates | Reference updates | Prompt and model updates |
-
-## 2. Project A — Income Tax Calculation
-
-| Component | Recommended approach | Reason |
+| Component | Selected approach | Measured evidence and justification |
 |---|---|---|
-| Tax calculation | Rules | Exact arithmetic and reproducibility |
-| Tax slab selection | Rules | Explicit statutory thresholds |
-| Deductions and rebates | Rules | Financial correctness |
-| Rule compilation | LLM + human review | Faster rule extraction and maintenance |
-| Natural language parsing | Rules + optional LLM | Efficient extraction with semantic fallback |
-| Input validation | Rules | Prevent invalid and ambiguous inputs |
-| Financial-year selection | Rules | Prevent stale-rule execution |
-| Tax explanations | Templates | Traceable and reproducible output |
-| Rule completeness | Tests + human review | Detect missing or incorrect provisions |
-
-### Evidence
-
-The deterministic implementations achieved 100%
-agreement with the existing oracle across 418
-distinct tax cases.
-
-Query-time LLM accuracy was 20% and 23.3%
-for the two financial years on smaller samples.
-
-The stale-rules experiment produced 128 silent
-wrong answers, demonstrating the importance
-of version control and financial-year validation.
-
-The final rule-based parser achieved 100% on
-development tests and 91.67% on the original
-fresh AI-generated evaluation before the CTC fix.
+| Tax calculation | Rules | 100% oracle agreement across 418 distinct cases; 30/30 official calculator checks |
+| Tax slab selection | Rules | Deterministic engine achieved 100% oracle agreement in both financial years |
+| Deductions and rebates | Rules | Deterministic engine achieved 100% overall accuracy; individual component accuracy was not separately measured |
+| Rule compilation | Hybrid | Approximately 4.8 seconds compilation time per financial year; compiled engine achieved 100% oracle agreement |
+| Natural language parsing | Hybrid | Refined rules achieved 100% development accuracy and 91.67% initial held-out accuracy; optional LLM fallback handles unresolved language |
+| Input validation | Rules | All 836 deterministic regression executions passed after validation changes |
+| Financial-year selection | Rules | Stale rules produced 128 silent wrong answers and only 39.3% accuracy |
+| Tax explanations | Rules | 100% citation presence for deterministic implementations; complete clause correctness remains unverified |
+| Rule completeness | Hybrid | 418 distinct oracle cases and 30 official calculator comparisons support human-reviewed validation |
 
 ### Decision
 
-Use deterministic rules for financial calculations.
-Use LLMs for assisted compilation and language
-understanding, with validation and human review.
+Use deterministic computation for financial calculations.
 
-## 3. Project B — Data Quality Detection
+Query-time LLM calculation achieved only 20% and 23.3% accuracy on the evaluated subsets, with mean latency of approximately 4.07 and 5.93 seconds.
 
-| Corruption category | Selected approach | Reason |
+Hand-coded rules achieved 100% oracle agreement with approximately 0.02 ms mean latency.
+
+LLM-assisted compilation provides a useful maintenance mechanism without introducing query-time inference costs.
+
+Rule compilation requires human review and approval before deployment.
+
+The optional language fallback is a proposed routing choice rather than evidence that the original hybrid parser outperformed the refined rule-based parser.
+
+## 2. Project B — Data Quality Detection
+
+| Corruption category | Selected approach | Measured evidence and justification |
 |---|---|---|
-| Schema drift | Rules + statistics | Detect structural and distribution changes |
-| Type corruption | Rules | Explicit data type constraints |
-| Date corruption | Rules | Deterministic date validation |
-| Coordinate corruption | Rules | Geographic bounds |
-| Exact duplicates | Rules | Exact matching |
-| Near duplicates | Statistics | Similarity-based detection |
-| Closed before created | Rules | Explicit temporal constraint |
-| Null corruption | Statistics | Detect abnormal missingness |
-| ZIP-borough mismatch | Rules | Reference-based validation |
-| Complaint mismatch | Rules | Known category relationships |
-| Resolution contradictions | Statistics | Higher observed recall |
-| Potential PII | Statistics | Higher observed pattern coverage |
+| Renamed or dropped columns | Hybrid | Rules and statistics achieved 100% batch detection and 0% false-alarm batches |
+| Column type change | Rules | 100% batch detection and 0% false-alarm batches |
+| Date format switch | Rules | 100% row recall and 0% false-alarm batches |
+| Swapped latitude and longitude | Rules | 100% row recall and 0% false-alarm batches |
+| Exact duplicates | Rules | 100% row recall and 0% false-alarm batches |
+| Near duplicates | Statistical | 91.5% recall versus 62.2% for rules; higher false-alarm rate accepted for recall |
+| Agency-specific null spike | Statistical | Both approaches achieved 100% recall, but statistics reduced false-alarm batches from 100% to 0% |
+| Closed before created | Rules | 100% recall and 0% false-alarm batches |
+| ZIP-borough mismatch | Rules | 100% recall versus 99.8% for statistics |
+| Complaint-descriptor mismatch | Rules | 99.8% recall versus 94.7% for statistics; higher false-alarm rate remains a limitation |
+| Resolution-status contradiction | Statistical | 91.2% recall versus 77% for rules; additional false alarms require review |
+| Potential PII | Statistical | 100% recall versus 61% for rules, with 0% false-alarm batches in the controlled benchmark |
 
-### Evidence
+The measurements above come from the individual detector benchmark rather than the separate optimized pipeline benchmark.
 
-The optimized pipeline detected all twelve
-corruption categories at the batch level.
+## 3. Pipeline-Level Decisions
 
-Compared with the initial LLM-assisted pipeline:
+| Component | Selected approach | Measured evidence |
+|---|---|---|
+| Structural validation | Rules | 100% batch detection for schema and type corruption |
+| Statistical anomaly detection | Statistical | Improved recall for near duplicates, resolution contradictions and potential PII |
+| Synchronous LLM confirmation | Excluded from optimized pipeline | Original review budget reduced resolution recall to 1.5% |
+| Optional semantic review | LLM | Proposed asynchronous review; additional production benefit remains unverified |
+| Final detection pipeline | Hybrid | 100% batch detection across all 12 corruption categories |
+| Cost optimization | Hybrid | Modeled monthly processing cost reduced from USD 298 to USD 2 |
+| Throughput optimization | Hybrid | Throughput increased from 461 to 10,811 rows per second |
 
-- Throughput increased from 461 to 10811 rows/s.
-- Resolution row recall increased from 1.5% to 90%.
-- PII row recall increased from 64% to 100%.
-- Runtime LLM calls decreased from 50 to zero.
-- Projected monthly processing cost decreased
-  from $298 to $2.
+## 4. Operational Trade-offs
 
-Higher recall introduced additional false alarms
-for resolution contradictions.
+### Rules
 
-### Decision
+Rules are preferred when constraints are explicit, correctness is critical and deterministic explanations are required.
 
-Use rules and statistics as the primary detection
-pipeline. Use LLMs selectively for asynchronous
-semantic review and explanations.
+Their main limitation is maintenance when requirements or business definitions change.
 
-LLM confirmation should not silently discard
-unreviewed deterministic alerts.
+### Statistics
 
-## 4. Operational Decision Framework
+Statistical detectors are preferred when anomalies depend on similarity, distributions or historical reference patterns.
 
-Use rules when:
+Their main limitations are reference-data quality, threshold selection and false alarms.
 
-- Constraints are explicitly defined.
-- Errors have significant financial consequences.
-- Reproducibility and auditability are essential.
+### LLMs
 
-Use statistics when:
+LLMs are useful for language interpretation, assisted rule generation and contextual explanations.
 
-- Abnormal patterns must be detected.
-- Similarity and distributions matter.
-- Fixed thresholds are insufficient.
+Their main limitations are latency, inference cost, nondeterminism and unsupported conclusions.
 
-Use LLMs when:
+### Hybrid
 
-- Natural language interpretation is required.
-- Unstructured information must be extracted.
-- Semantic explanations provide additional value.
+Hybrid systems combine complementary approaches while keeping deterministic validation in control of critical outputs.
 
-Use hybrid systems when:
-
-- Different subtasks require different capabilities.
-- Deterministic validation can constrain uncertainty.
-- The benefits justify additional complexity.
+Additional components must justify their operational complexity through measured benefits.
 
 ## 5. Final Recommendation
 
-Project A:
-Versioned deterministic tax execution with
-LLM-assisted compilation and optional extraction.
+### Project A
 
-Project B:
-Rules-plus-statistics detection with optional
-asynchronous LLM review.
+Versioned deterministic tax computation with LLM-assisted rule compilation, optional language extraction and mandatory validation.
 
-The recommended LLM review architecture is a
-proposed production design, not a fully validated
-implementation.
+### Project B
 
-The benchmark results support these decisions
-within the tested workloads. They do not establish
-universal superiority across all applications.
+Rules-plus-statistics detection with optional asynchronous semantic review.
 
-Cost projections exclude production infrastructure
-and human review expenses.
+The optimized pipeline improved throughput by approximately 23.4 times while eliminating runtime LLM calls in the measured workload.
+
+The asynchronous LLM review architecture remains proposed production work.
+
+## 6. Evidence and Limitations
+
+Supporting evidence:
+
+- [Project A Results](RESULTS_A.md)
+- [Project B Results](RESULTS_B.md)
+- [Detector Benchmark](project_b/results/detection_table.md)
+- [Optimized Pipeline](project_b/results/pipeline_table.md)
+- [Baseline LLM Pipeline](project_b/results/baseline_llm/pipeline_table.md)
+
+Results apply to the evaluated datasets and configurations.
+
+Aggregate tax accuracy does not establish independently measured accuracy for every individual statutory component.
+
+Controlled corruption recall does not establish equivalent performance on every naturally occurring data anomaly.
+
+Cost projections exclude production infrastructure and human review expenses.

@@ -1,0 +1,340 @@
+{
+ "impls": [
+  {
+   "impl": "a",
+   "fy_cases": "2025-26",
+   "rules_fy": "2025-26",
+   "n": 211,
+   "errors": 0,
+   "exact_old_pct": 100.0,
+   "exact_new_pct": 100.0,
+   "exact_both_pct": 100.0,
+   "silent_wrong": 0,
+   "deterministic_inputs": "5/5 identical over 10 runs",
+   "latency_mean_ms": 0.019242308407103847,
+   "latency_p95_ms": 0.025833025574684143,
+   "cost_per_1000_usd": 0.0,
+   "traceable_pct": 100.0,
+   "failures": []
+  },
+  {
+   "impl": "b",
+   "fy_cases": "2025-26",
+   "rules_fy": "2025-26",
+   "n": 30,
+   "errors": 0,
+   "exact_old_pct": 33.333333333333336,
+   "exact_new_pct": 33.333333333333336,
+   "exact_both_pct": 23.333333333333332,
+   "silent_wrong": 23,
+   "deterministic_inputs": "4/5 identical over 10 runs",
+   "latency_mean_ms": 5934.743817647299,
+   "latency_p95_ms": 14305.8180809021,
+   "cost_per_1000_usd": 3.0671468354430385,
+   "traceable_pct": 96.66666666666667,
+   "failures": [
+    {
+     "id": "2025-26-006",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 80600.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 80600.0,
+      "new": 39520.0
+     }
+    },
+    {
+     "id": "2025-26-007",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 80810.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 80910.0,
+      "new": 31250.0
+     }
+    },
+    {
+     "id": "2025-26-008",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 192400.0,
+      "new": 0.0
+     }
+    },
+    {
+     "id": "2025-26-009",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 0.0
+     },
+     "got": {
+      "old": 195000.0,
+      "new": 0.0
+     }
+    },
+    {
+     "id": "2025-26-010",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187200.0,
+      "new": 10.0
+     },
+     "got": {
+      "old": 192400.0,
+      "new": 83200.0
+     }
+    },
+    {
+     "id": "2025-26-011",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 187510.0,
+      "new": 1040.0
+     },
+     "got": {
+      "old": 187510.0,
+      "new": 100.0
+     }
+    },
+    {
+     "id": "2025-26-012",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 312000.0,
+      "new": 124800.0
+     },
+     "got": {
+      "old": 296400.0,
+      "new": 166400.0
+     }
+    },
+    {
+     "id": "2025-26-013",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 312000.0,
+      "new": 124800.0
+     },
+     "got": {
+      "old": 306800.0,
+      "new": 135200.0
+     }
+    },
+    {
+     "id": "2025-26-014",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 312000.0,
+      "new": 124800.0
+     },
+     "got": {
+      "old": 303430.0,
+      "new": 169010.0
+     }
+    },
+    {
+     "id": "2025-26-015",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 312310.0,
+      "new": 125010.0
+     },
+     "got": {
+      "old": 301910.0,
+      "new": 156160.0
+     }
+    },
+    {
+     "id": "2025-26-016",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 436800.0,
+      "new": 208000.0
+     },
+     "got": {
+      "old": 405340.0,
+      "new": 273000.0
+     }
+    },
+    {
+     "id": "2025-26-017",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 436800.0,
+      "new": 208000.0
+     },
+     "got": {
+      "old": 444600.0,
+      "new": 208000.0
+     }
+    },
+    {
+     "id": "2025-26-019",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 437110.0,
+      "new": 208260.0
+     },
+     "got": {
+      "old": 444910.0,
+      "new": 249760.0
+     }
+    },
+    {
+     "id": "2025-26-020",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 561600.0,
+      "new": 312000.0
+     },
+     "got": {
+      "old": 540800.0,
+      "new": 364000.0
+     }
+    },
+    {
+     "id": "2025-26-021",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 561600.0,
+      "new": 312000.0
+     },
+     "got": {
+      "old": 509600.0,
+      "new": 353600.0
+     }
+    },
+    {
+     "id": "2025-26-022",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 561600.0,
+      "new": 312000.0
+     },
+     "got": {
+      "old": 535600.0,
+      "new": 436800.0
+     }
+    },
+    {
+     "id": "2025-26-023",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 561910.0,
+      "new": 312310.0
+     },
+     "got": {
+      "old": 541110.0,
+      "new": 353910.0
+     }
+    },
+    {
+     "id": "2025-26-024",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 193440.0,
+      "new": 20790.0
+     },
+     "got": {
+      "old": 193390.0,
+      "new": 69680.0
+     }
+    },
+    {
+     "id": "2025-26-025",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 193440.0,
+      "new": 20800.0
+     },
+     "got": {
+      "old": 190840.0,
+      "new": 85280.0
+     }
+    },
+    {
+     "id": "2025-26-026",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 193440.0,
+      "new": 20810.0
+     },
+     "got": {
+      "old": 198640.0,
+      "new": 87360.0
+     }
+    },
+    {
+     "id": "2025-26-027",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 193750.0,
+      "new": 21840.0
+     },
+     "got": {
+      "old": 193750.0,
+      "new": 87520.0
+     }
+    },
+    {
+     "id": "2025-26-028",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 199680.0,
+      "new": 41590.0
+     },
+     "got": {
+      "old": 212680.0,
+      "new": 4150.0
+     }
+    },
+    {
+     "id": "2025-26-029",
+     "tag": "new-slab/rebate edge",
+     "expected": {
+      "old": 199680.0,
+      "new": 41600.0
+     },
+     "got": {
+      "old": 202280.0,
+      "new": 62400.0
+     }
+    }
+   ]
+  },
+  {
+   "impl": "c",
+   "fy_cases": "2025-26",
+   "rules_fy": "2025-26",
+   "n": 211,
+   "errors": 0,
+   "exact_old_pct": 100.0,
+   "exact_new_pct": 100.0,
+   "exact_both_pct": 100.0,
+   "silent_wrong": 0,
+   "deterministic_inputs": "5/5 identical over 10 runs",
+   "latency_mean_ms": 0.05435781063450174,
+   "latency_p95_ms": 0.055957993026822805,
+   "cost_per_1000_usd": 0.0,
+   "traceable_pct": 100.0,
+   "failures": []
+  }
+ ],
+ "parsers": [],
+ "llm_usage": {
+  "calls": 79,
+  "tokens_in": 135507,
+  "tokens_out": 80661,
+  "cost_usd": 0.2423046,
+  "avg_latency_s": 6.204722407497937
+ }
+}

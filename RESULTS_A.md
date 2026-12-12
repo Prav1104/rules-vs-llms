@@ -158,6 +158,25 @@ Observed LLM compilation time was approximately
 4.8 seconds per financial year, excluding human
 review and verification time.
 
+### Change Management Assessment
+
+- Hand-coded rules: financial-year parameters are
+  maintained in separate versioned configurations.
+- Query-time LLM: updated statutory text must be
+  supplied for the requested financial year.
+- LLM-compiled rules: updated rule text is compiled,
+  reviewed and executed deterministically.
+
+The stale-rule experiment demonstrated that outdated
+tax provisions can produce incorrect results without
+execution errors.
+
+Financial-year validation was introduced to prevent
+accidental use of an incompatible rule version.
+
+Historical manual update durations were not recorded.
+Therefore, no unsupported timing comparison is claimed.
+
 ### Implementation Change Log
 
 | Implementation | Change mechanism | Recorded update time |
